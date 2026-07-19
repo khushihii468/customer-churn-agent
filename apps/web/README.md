@@ -1,4 +1,43 @@
 # RetailIQ Web
 
-Frontend app location reserved for Milestone 10. This milestone only establishes the monorepo location and basic package metadata.
+Milestone 10 adds the first React + TypeScript analytics dashboard for RetailIQ.
 
+## What it shows
+
+- KPI summary from `/api/v1/dashboard/summary`
+- at-risk customer list
+- customer risk detail and explainability panel
+- pricing opportunities for the selected customer
+- pricing recommendation detail view
+
+## Manual setup
+
+Install dependencies from `apps/web`:
+
+```bash
+npm install
+```
+
+## Run
+
+Start the API first from `apps/api`, then from `apps/web` run:
+
+```bash
+npm run dev
+```
+
+The frontend expects the API at:
+
+`http://localhost:8000/api/v1`
+
+To override it:
+
+```bash
+VITE_API_BASE_URL=http://localhost:8000/api/v1 npm run dev
+```
+
+## Build
+
+```bash
+npm run build
+```

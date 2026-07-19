@@ -1,0 +1,376 @@
+customer_id,product_id,category_id,churn_probability,predicted_units_next_7d,available_inventory_units,inventory_cover_days,base_price,avg_competitor_price,competitor_gap_pct,recommended_discount_pct,recommended_price,reason_1,reason_2,reason_3
+17,8,3,0.978772,2.38,35,102.9412,262.45,245.84,6.3276,14.0,225.71,High churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+17,13,5,0.978772,6.405,134,146.4481,179.94,169.62,5.7365,14.0,154.75,High churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+17,9,3,0.978772,3.63,191,368.3196,228.84,216.93,5.2031,14.0,196.8,High churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+17,12,4,0.978772,6.48,59,63.7346,200.33,190.02,5.1448,14.0,172.28,High churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+13,8,3,0.781219,2.38,35,102.9412,262.45,245.84,6.3276,14.0,225.71,High churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+13,13,5,0.781219,6.405,134,146.4481,179.94,169.62,5.7365,14.0,154.75,High churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+13,9,3,0.781219,3.63,191,368.3196,228.84,216.93,5.2031,14.0,196.8,High churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+13,12,4,0.781219,6.48,59,63.7346,200.33,190.02,5.1448,14.0,172.28,High churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+23,8,3,0.674877,2.38,35,102.9412,262.45,245.84,6.3276,14.0,225.71,High churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+23,13,5,0.674877,6.405,134,146.4481,179.94,169.62,5.7365,14.0,154.75,High churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+23,9,3,0.674877,3.63,191,368.3196,228.84,216.93,5.2031,14.0,196.8,High churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+23,12,4,0.674877,6.48,59,63.7346,200.33,190.02,5.1448,14.0,172.28,High churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+17,11,4,0.978772,7.41,195,184.2105,46.01,42.55,7.5201,12.5,40.26,High churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+17,4,2,0.978772,7.245,152,146.8599,196.33,183.56,6.5038,12.5,171.79,High churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+13,11,4,0.781219,7.41,195,184.2105,46.01,42.55,7.5201,12.5,40.26,High churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+13,4,2,0.781219,7.245,152,146.8599,196.33,183.56,6.5038,12.5,171.79,High churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+23,11,4,0.674877,7.41,195,184.2105,46.01,42.55,7.5201,12.5,40.26,High churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+23,4,2,0.674877,7.245,152,146.8599,196.33,183.56,6.5038,12.5,171.79,High churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+17,10,4,0.978772,3.94,142,252.2843,83.02,79.13,4.6816,12.0,73.06,High churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+17,6,2,0.978772,3.48,79,158.908,187.5,179.33,4.3585,12.0,165.0,High churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+17,1,1,0.978772,3.755,159,296.4048,211.11,202.26,4.1937,12.0,185.78,High churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+17,15,5,0.978772,6.94,118,119.0202,204.79,196.7,3.9493,12.0,180.22,High churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+17,2,1,0.978772,5.175,53,71.6908,91.96,88.71,3.5305,12.0,80.92,High churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+17,3,1,0.978772,2.475,140,395.9596,222.36,216.56,2.6094,12.0,195.68,High churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+17,7,3,0.978772,4.0,56,98.0,144.69,142.16,1.747,12.0,127.33,High churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+13,10,4,0.781219,3.94,142,252.2843,83.02,79.13,4.6816,12.0,73.06,High churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+13,6,2,0.781219,3.48,79,158.908,187.5,179.33,4.3585,12.0,165.0,High churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+13,1,1,0.781219,3.755,159,296.4048,211.11,202.26,4.1937,12.0,185.78,High churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+13,15,5,0.781219,6.94,118,119.0202,204.79,196.7,3.9493,12.0,180.22,High churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+13,2,1,0.781219,5.175,53,71.6908,91.96,88.71,3.5305,12.0,80.92,High churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+13,3,1,0.781219,2.475,140,395.9596,222.36,216.56,2.6094,12.0,195.68,High churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+13,7,3,0.781219,4.0,56,98.0,144.69,142.16,1.747,12.0,127.33,High churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+23,10,4,0.674877,3.94,142,252.2843,83.02,79.13,4.6816,12.0,73.06,High churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+23,6,2,0.674877,3.48,79,158.908,187.5,179.33,4.3585,12.0,165.0,High churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+23,1,1,0.674877,3.755,159,296.4048,211.11,202.26,4.1937,12.0,185.78,High churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+23,15,5,0.674877,6.94,118,119.0202,204.79,196.7,3.9493,12.0,180.22,High churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+23,2,1,0.674877,5.175,53,71.6908,91.96,88.71,3.5305,12.0,80.92,High churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+23,3,1,0.674877,2.475,140,395.9596,222.36,216.56,2.6094,12.0,195.68,High churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+23,7,3,0.674877,4.0,56,98.0,144.69,142.16,1.747,12.0,127.33,High churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+14,8,3,0.630297,2.38,35,102.9412,262.45,245.84,6.3276,11.0,233.58,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+14,13,5,0.630297,6.405,134,146.4481,179.94,169.62,5.7365,11.0,160.15,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+14,9,3,0.630297,3.63,191,368.3196,228.84,216.93,5.2031,11.0,203.67,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+14,12,4,0.630297,6.48,59,63.7346,200.33,190.02,5.1448,11.0,178.29,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+20,8,3,0.583782,2.38,35,102.9412,262.45,245.84,6.3276,11.0,233.58,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+20,13,5,0.583782,6.405,134,146.4481,179.94,169.62,5.7365,11.0,160.15,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+20,9,3,0.583782,3.63,191,368.3196,228.84,216.93,5.2031,11.0,203.67,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+20,12,4,0.583782,6.48,59,63.7346,200.33,190.02,5.1448,11.0,178.29,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+24,8,3,0.52589,2.38,35,102.9412,262.45,245.84,6.3276,11.0,233.58,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+24,13,5,0.52589,6.405,134,146.4481,179.94,169.62,5.7365,11.0,160.15,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+24,9,3,0.52589,3.63,191,368.3196,228.84,216.93,5.2031,11.0,203.67,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+24,12,4,0.52589,6.48,59,63.7346,200.33,190.02,5.1448,11.0,178.29,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+2,8,3,0.516702,2.38,35,102.9412,262.45,245.84,6.3276,11.0,233.58,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+2,13,5,0.516702,6.405,134,146.4481,179.94,169.62,5.7365,11.0,160.15,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+2,9,3,0.516702,3.63,191,368.3196,228.84,216.93,5.2031,11.0,203.67,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+2,12,4,0.516702,6.48,59,63.7346,200.33,190.02,5.1448,11.0,178.29,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+4,8,3,0.512104,2.38,35,102.9412,262.45,245.84,6.3276,11.0,233.58,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+4,13,5,0.512104,6.405,134,146.4481,179.94,169.62,5.7365,11.0,160.15,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+4,9,3,0.512104,3.63,191,368.3196,228.84,216.93,5.2031,11.0,203.67,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+4,12,4,0.512104,6.48,59,63.7346,200.33,190.02,5.1448,11.0,178.29,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+7,8,3,0.507921,2.38,35,102.9412,262.45,245.84,6.3276,11.0,233.58,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+7,13,5,0.507921,6.405,134,146.4481,179.94,169.62,5.7365,11.0,160.15,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+7,9,3,0.507921,3.63,191,368.3196,228.84,216.93,5.2031,11.0,203.67,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+7,12,4,0.507921,6.48,59,63.7346,200.33,190.02,5.1448,11.0,178.29,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+8,8,3,0.483739,2.38,35,102.9412,262.45,245.84,6.3276,11.0,233.58,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+8,13,5,0.483739,6.405,134,146.4481,179.94,169.62,5.7365,11.0,160.15,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+8,9,3,0.483739,3.63,191,368.3196,228.84,216.93,5.2031,11.0,203.67,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+8,12,4,0.483739,6.48,59,63.7346,200.33,190.02,5.1448,11.0,178.29,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+19,8,3,0.465543,2.38,35,102.9412,262.45,245.84,6.3276,11.0,233.58,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+19,13,5,0.465543,6.405,134,146.4481,179.94,169.62,5.7365,11.0,160.15,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+19,9,3,0.465543,3.63,191,368.3196,228.84,216.93,5.2031,11.0,203.67,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+19,12,4,0.465543,6.48,59,63.7346,200.33,190.02,5.1448,11.0,178.29,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+21,8,3,0.453673,2.38,35,102.9412,262.45,245.84,6.3276,11.0,233.58,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+21,13,5,0.453673,6.405,134,146.4481,179.94,169.62,5.7365,11.0,160.15,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+21,9,3,0.453673,3.63,191,368.3196,228.84,216.93,5.2031,11.0,203.67,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+21,12,4,0.453673,6.48,59,63.7346,200.33,190.02,5.1448,11.0,178.29,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+17,5,2,0.978772,7.17,104,101.5342,84.03,80.15,4.6148,10.5,75.21,High churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+17,14,5,0.978772,7.14,149,146.0784,41.8,40.74,2.5253,10.5,37.41,High churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+13,5,2,0.781219,7.17,104,101.5342,84.03,80.15,4.6148,10.5,75.21,High churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+13,14,5,0.781219,7.14,149,146.0784,41.8,40.74,2.5253,10.5,37.41,High churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+23,5,2,0.674877,7.17,104,101.5342,84.03,80.15,4.6148,10.5,75.21,High churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+23,14,5,0.674877,7.14,149,146.0784,41.8,40.74,2.5253,10.5,37.41,High churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+14,11,4,0.630297,7.41,195,184.2105,46.01,42.55,7.5201,9.5,41.64,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+14,4,2,0.630297,7.245,152,146.8599,196.33,183.56,6.5038,9.5,177.68,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+20,11,4,0.583782,7.41,195,184.2105,46.01,42.55,7.5201,9.5,41.64,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+20,4,2,0.583782,7.245,152,146.8599,196.33,183.56,6.5038,9.5,177.68,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+24,11,4,0.52589,7.41,195,184.2105,46.01,42.55,7.5201,9.5,41.64,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+24,4,2,0.52589,7.245,152,146.8599,196.33,183.56,6.5038,9.5,177.68,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+2,11,4,0.516702,7.41,195,184.2105,46.01,42.55,7.5201,9.5,41.64,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+2,4,2,0.516702,7.245,152,146.8599,196.33,183.56,6.5038,9.5,177.68,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+4,11,4,0.512104,7.41,195,184.2105,46.01,42.55,7.5201,9.5,41.64,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+4,4,2,0.512104,7.245,152,146.8599,196.33,183.56,6.5038,9.5,177.68,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+7,11,4,0.507921,7.41,195,184.2105,46.01,42.55,7.5201,9.5,41.64,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+7,4,2,0.507921,7.245,152,146.8599,196.33,183.56,6.5038,9.5,177.68,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+8,11,4,0.483739,7.41,195,184.2105,46.01,42.55,7.5201,9.5,41.64,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+8,4,2,0.483739,7.245,152,146.8599,196.33,183.56,6.5038,9.5,177.68,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+19,11,4,0.465543,7.41,195,184.2105,46.01,42.55,7.5201,9.5,41.64,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+19,4,2,0.465543,7.245,152,146.8599,196.33,183.56,6.5038,9.5,177.68,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+21,11,4,0.453673,7.41,195,184.2105,46.01,42.55,7.5201,9.5,41.64,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+21,4,2,0.453673,7.245,152,146.8599,196.33,183.56,6.5038,9.5,177.68,Elevated churn probability,Competitor price is materially lower,Inventory surplus relative to forecast demand
+14,10,4,0.630297,3.94,142,252.2843,83.02,79.13,4.6816,9.0,75.55,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+14,6,2,0.630297,3.48,79,158.908,187.5,179.33,4.3585,9.0,170.62,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+14,1,1,0.630297,3.755,159,296.4048,211.11,202.26,4.1937,9.0,192.11,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+14,15,5,0.630297,6.94,118,119.0202,204.79,196.7,3.9493,9.0,186.36,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+14,2,1,0.630297,5.175,53,71.6908,91.96,88.71,3.5305,9.0,83.68,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+14,3,1,0.630297,2.475,140,395.9596,222.36,216.56,2.6094,9.0,202.35,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+14,7,3,0.630297,4.0,56,98.0,144.69,142.16,1.747,9.0,131.67,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+20,10,4,0.583782,3.94,142,252.2843,83.02,79.13,4.6816,9.0,75.55,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+20,6,2,0.583782,3.48,79,158.908,187.5,179.33,4.3585,9.0,170.62,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+20,1,1,0.583782,3.755,159,296.4048,211.11,202.26,4.1937,9.0,192.11,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+20,15,5,0.583782,6.94,118,119.0202,204.79,196.7,3.9493,9.0,186.36,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+20,2,1,0.583782,5.175,53,71.6908,91.96,88.71,3.5305,9.0,83.68,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+20,3,1,0.583782,2.475,140,395.9596,222.36,216.56,2.6094,9.0,202.35,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+20,7,3,0.583782,4.0,56,98.0,144.69,142.16,1.747,9.0,131.67,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+24,10,4,0.52589,3.94,142,252.2843,83.02,79.13,4.6816,9.0,75.55,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+24,6,2,0.52589,3.48,79,158.908,187.5,179.33,4.3585,9.0,170.62,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+24,1,1,0.52589,3.755,159,296.4048,211.11,202.26,4.1937,9.0,192.11,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+24,15,5,0.52589,6.94,118,119.0202,204.79,196.7,3.9493,9.0,186.36,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+24,2,1,0.52589,5.175,53,71.6908,91.96,88.71,3.5305,9.0,83.68,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+24,3,1,0.52589,2.475,140,395.9596,222.36,216.56,2.6094,9.0,202.35,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+24,7,3,0.52589,4.0,56,98.0,144.69,142.16,1.747,9.0,131.67,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+2,10,4,0.516702,3.94,142,252.2843,83.02,79.13,4.6816,9.0,75.55,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+2,6,2,0.516702,3.48,79,158.908,187.5,179.33,4.3585,9.0,170.62,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+2,1,1,0.516702,3.755,159,296.4048,211.11,202.26,4.1937,9.0,192.11,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+2,15,5,0.516702,6.94,118,119.0202,204.79,196.7,3.9493,9.0,186.36,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+2,2,1,0.516702,5.175,53,71.6908,91.96,88.71,3.5305,9.0,83.68,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+2,3,1,0.516702,2.475,140,395.9596,222.36,216.56,2.6094,9.0,202.35,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+2,7,3,0.516702,4.0,56,98.0,144.69,142.16,1.747,9.0,131.67,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+4,10,4,0.512104,3.94,142,252.2843,83.02,79.13,4.6816,9.0,75.55,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+4,6,2,0.512104,3.48,79,158.908,187.5,179.33,4.3585,9.0,170.62,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+4,1,1,0.512104,3.755,159,296.4048,211.11,202.26,4.1937,9.0,192.11,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+4,15,5,0.512104,6.94,118,119.0202,204.79,196.7,3.9493,9.0,186.36,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+4,2,1,0.512104,5.175,53,71.6908,91.96,88.71,3.5305,9.0,83.68,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+4,3,1,0.512104,2.475,140,395.9596,222.36,216.56,2.6094,9.0,202.35,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+4,7,3,0.512104,4.0,56,98.0,144.69,142.16,1.747,9.0,131.67,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+7,10,4,0.507921,3.94,142,252.2843,83.02,79.13,4.6816,9.0,75.55,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+7,6,2,0.507921,3.48,79,158.908,187.5,179.33,4.3585,9.0,170.62,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+7,1,1,0.507921,3.755,159,296.4048,211.11,202.26,4.1937,9.0,192.11,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+7,15,5,0.507921,6.94,118,119.0202,204.79,196.7,3.9493,9.0,186.36,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+7,2,1,0.507921,5.175,53,71.6908,91.96,88.71,3.5305,9.0,83.68,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+7,3,1,0.507921,2.475,140,395.9596,222.36,216.56,2.6094,9.0,202.35,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+7,7,3,0.507921,4.0,56,98.0,144.69,142.16,1.747,9.0,131.67,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+8,10,4,0.483739,3.94,142,252.2843,83.02,79.13,4.6816,9.0,75.55,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+8,6,2,0.483739,3.48,79,158.908,187.5,179.33,4.3585,9.0,170.62,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+8,1,1,0.483739,3.755,159,296.4048,211.11,202.26,4.1937,9.0,192.11,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+8,15,5,0.483739,6.94,118,119.0202,204.79,196.7,3.9493,9.0,186.36,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+8,2,1,0.483739,5.175,53,71.6908,91.96,88.71,3.5305,9.0,83.68,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+8,3,1,0.483739,2.475,140,395.9596,222.36,216.56,2.6094,9.0,202.35,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+8,7,3,0.483739,4.0,56,98.0,144.69,142.16,1.747,9.0,131.67,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+19,10,4,0.465543,3.94,142,252.2843,83.02,79.13,4.6816,9.0,75.55,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+19,6,2,0.465543,3.48,79,158.908,187.5,179.33,4.3585,9.0,170.62,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+19,1,1,0.465543,3.755,159,296.4048,211.11,202.26,4.1937,9.0,192.11,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+19,15,5,0.465543,6.94,118,119.0202,204.79,196.7,3.9493,9.0,186.36,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+19,2,1,0.465543,5.175,53,71.6908,91.96,88.71,3.5305,9.0,83.68,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+19,3,1,0.465543,2.475,140,395.9596,222.36,216.56,2.6094,9.0,202.35,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+19,7,3,0.465543,4.0,56,98.0,144.69,142.16,1.747,9.0,131.67,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+21,10,4,0.453673,3.94,142,252.2843,83.02,79.13,4.6816,9.0,75.55,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+21,6,2,0.453673,3.48,79,158.908,187.5,179.33,4.3585,9.0,170.62,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+21,1,1,0.453673,3.755,159,296.4048,211.11,202.26,4.1937,9.0,192.11,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+21,15,5,0.453673,6.94,118,119.0202,204.79,196.7,3.9493,9.0,186.36,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+21,2,1,0.453673,5.175,53,71.6908,91.96,88.71,3.5305,9.0,83.68,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+21,3,1,0.453673,2.475,140,395.9596,222.36,216.56,2.6094,9.0,202.35,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+21,7,3,0.453673,4.0,56,98.0,144.69,142.16,1.747,9.0,131.67,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+18,8,3,0.420722,2.38,35,102.9412,262.45,245.84,6.3276,8.0,241.45,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+18,13,5,0.420722,6.405,134,146.4481,179.94,169.62,5.7365,8.0,165.54,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+18,9,3,0.420722,3.63,191,368.3196,228.84,216.93,5.2031,8.0,210.53,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+18,12,4,0.420722,6.48,59,63.7346,200.33,190.02,5.1448,8.0,184.3,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+5,8,3,0.418763,2.38,35,102.9412,262.45,245.84,6.3276,8.0,241.45,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+5,13,5,0.418763,6.405,134,146.4481,179.94,169.62,5.7365,8.0,165.54,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+5,9,3,0.418763,3.63,191,368.3196,228.84,216.93,5.2031,8.0,210.53,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+5,12,4,0.418763,6.48,59,63.7346,200.33,190.02,5.1448,8.0,184.3,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+12,8,3,0.395731,2.38,35,102.9412,262.45,245.84,6.3276,8.0,241.45,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+12,13,5,0.395731,6.405,134,146.4481,179.94,169.62,5.7365,8.0,165.54,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+12,9,3,0.395731,3.63,191,368.3196,228.84,216.93,5.2031,8.0,210.53,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+12,12,4,0.395731,6.48,59,63.7346,200.33,190.02,5.1448,8.0,184.3,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+10,8,3,0.378977,2.38,35,102.9412,262.45,245.84,6.3276,8.0,241.45,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+10,13,5,0.378977,6.405,134,146.4481,179.94,169.62,5.7365,8.0,165.54,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+10,9,3,0.378977,3.63,191,368.3196,228.84,216.93,5.2031,8.0,210.53,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+10,12,4,0.378977,6.48,59,63.7346,200.33,190.02,5.1448,8.0,184.3,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+3,8,3,0.376695,2.38,35,102.9412,262.45,245.84,6.3276,8.0,241.45,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+3,13,5,0.376695,6.405,134,146.4481,179.94,169.62,5.7365,8.0,165.54,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+3,9,3,0.376695,3.63,191,368.3196,228.84,216.93,5.2031,8.0,210.53,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+3,12,4,0.376695,6.48,59,63.7346,200.33,190.02,5.1448,8.0,184.3,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+6,8,3,0.373009,2.38,35,102.9412,262.45,245.84,6.3276,8.0,241.45,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+6,13,5,0.373009,6.405,134,146.4481,179.94,169.62,5.7365,8.0,165.54,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+6,9,3,0.373009,3.63,191,368.3196,228.84,216.93,5.2031,8.0,210.53,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+6,12,4,0.373009,6.48,59,63.7346,200.33,190.02,5.1448,8.0,184.3,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+16,8,3,0.349074,2.38,35,102.9412,262.45,245.84,6.3276,8.0,241.45,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+16,13,5,0.349074,6.405,134,146.4481,179.94,169.62,5.7365,8.0,165.54,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+16,9,3,0.349074,3.63,191,368.3196,228.84,216.93,5.2031,8.0,210.53,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+16,12,4,0.349074,6.48,59,63.7346,200.33,190.02,5.1448,8.0,184.3,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+11,8,3,0.331004,2.38,35,102.9412,262.45,245.84,6.3276,8.0,241.45,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+11,13,5,0.331004,6.405,134,146.4481,179.94,169.62,5.7365,8.0,165.54,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+11,9,3,0.331004,3.63,191,368.3196,228.84,216.93,5.2031,8.0,210.53,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+11,12,4,0.331004,6.48,59,63.7346,200.33,190.02,5.1448,8.0,184.3,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+1,8,3,0.304526,2.38,35,102.9412,262.45,245.84,6.3276,8.0,241.45,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+1,13,5,0.304526,6.405,134,146.4481,179.94,169.62,5.7365,8.0,165.54,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+1,9,3,0.304526,3.63,191,368.3196,228.84,216.93,5.2031,8.0,210.53,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+1,12,4,0.304526,6.48,59,63.7346,200.33,190.02,5.1448,8.0,184.3,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+25,8,3,0.258854,2.38,35,102.9412,262.45,245.84,6.3276,8.0,241.45,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+25,13,5,0.258854,6.405,134,146.4481,179.94,169.62,5.7365,8.0,165.54,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+25,9,3,0.258854,3.63,191,368.3196,228.84,216.93,5.2031,8.0,210.53,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+25,12,4,0.258854,6.48,59,63.7346,200.33,190.02,5.1448,8.0,184.3,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+9,8,3,0.173661,2.38,35,102.9412,262.45,245.84,6.3276,8.0,241.45,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+9,13,5,0.173661,6.405,134,146.4481,179.94,169.62,5.7365,8.0,165.54,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+9,9,3,0.173661,3.63,191,368.3196,228.84,216.93,5.2031,8.0,210.53,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+9,12,4,0.173661,6.48,59,63.7346,200.33,190.02,5.1448,8.0,184.3,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+22,8,3,0.099583,2.38,35,102.9412,262.45,245.84,6.3276,8.0,241.45,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+22,13,5,0.099583,6.405,134,146.4481,179.94,169.62,5.7365,8.0,165.54,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+22,9,3,0.099583,3.63,191,368.3196,228.84,216.93,5.2031,8.0,210.53,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+22,12,4,0.099583,6.48,59,63.7346,200.33,190.02,5.1448,8.0,184.3,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+15,8,3,0.076551,2.38,35,102.9412,262.45,245.84,6.3276,8.0,241.45,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+15,13,5,0.076551,6.405,134,146.4481,179.94,169.62,5.7365,8.0,165.54,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+15,9,3,0.076551,3.63,191,368.3196,228.84,216.93,5.2031,8.0,210.53,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+15,12,4,0.076551,6.48,59,63.7346,200.33,190.02,5.1448,8.0,184.3,Competitor price is materially lower,Inventory surplus relative to forecast demand,
+14,5,2,0.630297,7.17,104,101.5342,84.03,80.15,4.6148,7.5,77.73,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+14,14,5,0.630297,7.14,149,146.0784,41.8,40.74,2.5253,7.5,38.66,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+20,5,2,0.583782,7.17,104,101.5342,84.03,80.15,4.6148,7.5,77.73,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+20,14,5,0.583782,7.14,149,146.0784,41.8,40.74,2.5253,7.5,38.66,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+24,5,2,0.52589,7.17,104,101.5342,84.03,80.15,4.6148,7.5,77.73,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+24,14,5,0.52589,7.14,149,146.0784,41.8,40.74,2.5253,7.5,38.66,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+2,5,2,0.516702,7.17,104,101.5342,84.03,80.15,4.6148,7.5,77.73,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+2,14,5,0.516702,7.14,149,146.0784,41.8,40.74,2.5253,7.5,38.66,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+4,5,2,0.512104,7.17,104,101.5342,84.03,80.15,4.6148,7.5,77.73,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+4,14,5,0.512104,7.14,149,146.0784,41.8,40.74,2.5253,7.5,38.66,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+7,5,2,0.507921,7.17,104,101.5342,84.03,80.15,4.6148,7.5,77.73,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+7,14,5,0.507921,7.14,149,146.0784,41.8,40.74,2.5253,7.5,38.66,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+8,5,2,0.483739,7.17,104,101.5342,84.03,80.15,4.6148,7.5,77.73,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+8,14,5,0.483739,7.14,149,146.0784,41.8,40.74,2.5253,7.5,38.66,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+19,5,2,0.465543,7.17,104,101.5342,84.03,80.15,4.6148,7.5,77.73,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+19,14,5,0.465543,7.14,149,146.0784,41.8,40.74,2.5253,7.5,38.66,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+21,5,2,0.453673,7.17,104,101.5342,84.03,80.15,4.6148,7.5,77.73,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+21,14,5,0.453673,7.14,149,146.0784,41.8,40.74,2.5253,7.5,38.66,Elevated churn probability,Competitor price is slightly lower,Inventory surplus relative to forecast demand
+18,11,4,0.420722,7.41,195,184.2105,46.01,42.55,7.5201,6.5,43.02,Competitor price is materially lower,Inventory surplus relative to forecast demand,Healthy expected demand
+18,4,2,0.420722,7.245,152,146.8599,196.33,183.56,6.5038,6.5,183.57,Competitor price is materially lower,Inventory surplus relative to forecast demand,Healthy expected demand
+5,11,4,0.418763,7.41,195,184.2105,46.01,42.55,7.5201,6.5,43.02,Competitor price is materially lower,Inventory surplus relative to forecast demand,Healthy expected demand
+5,4,2,0.418763,7.245,152,146.8599,196.33,183.56,6.5038,6.5,183.57,Competitor price is materially lower,Inventory surplus relative to forecast demand,Healthy expected demand
+12,11,4,0.395731,7.41,195,184.2105,46.01,42.55,7.5201,6.5,43.02,Competitor price is materially lower,Inventory surplus relative to forecast demand,Healthy expected demand
+12,4,2,0.395731,7.245,152,146.8599,196.33,183.56,6.5038,6.5,183.57,Competitor price is materially lower,Inventory surplus relative to forecast demand,Healthy expected demand
+10,11,4,0.378977,7.41,195,184.2105,46.01,42.55,7.5201,6.5,43.02,Competitor price is materially lower,Inventory surplus relative to forecast demand,Healthy expected demand
+10,4,2,0.378977,7.245,152,146.8599,196.33,183.56,6.5038,6.5,183.57,Competitor price is materially lower,Inventory surplus relative to forecast demand,Healthy expected demand
+3,11,4,0.376695,7.41,195,184.2105,46.01,42.55,7.5201,6.5,43.02,Competitor price is materially lower,Inventory surplus relative to forecast demand,Healthy expected demand
+3,4,2,0.376695,7.245,152,146.8599,196.33,183.56,6.5038,6.5,183.57,Competitor price is materially lower,Inventory surplus relative to forecast demand,Healthy expected demand
+6,11,4,0.373009,7.41,195,184.2105,46.01,42.55,7.5201,6.5,43.02,Competitor price is materially lower,Inventory surplus relative to forecast demand,Healthy expected demand
+6,4,2,0.373009,7.245,152,146.8599,196.33,183.56,6.5038,6.5,183.57,Competitor price is materially lower,Inventory surplus relative to forecast demand,Healthy expected demand
+16,11,4,0.349074,7.41,195,184.2105,46.01,42.55,7.5201,6.5,43.02,Competitor price is materially lower,Inventory surplus relative to forecast demand,Healthy expected demand
+16,4,2,0.349074,7.245,152,146.8599,196.33,183.56,6.5038,6.5,183.57,Competitor price is materially lower,Inventory surplus relative to forecast demand,Healthy expected demand
+11,11,4,0.331004,7.41,195,184.2105,46.01,42.55,7.5201,6.5,43.02,Competitor price is materially lower,Inventory surplus relative to forecast demand,Healthy expected demand
+11,4,2,0.331004,7.245,152,146.8599,196.33,183.56,6.5038,6.5,183.57,Competitor price is materially lower,Inventory surplus relative to forecast demand,Healthy expected demand
+1,11,4,0.304526,7.41,195,184.2105,46.01,42.55,7.5201,6.5,43.02,Competitor price is materially lower,Inventory surplus relative to forecast demand,Healthy expected demand
+1,4,2,0.304526,7.245,152,146.8599,196.33,183.56,6.5038,6.5,183.57,Competitor price is materially lower,Inventory surplus relative to forecast demand,Healthy expected demand
+25,11,4,0.258854,7.41,195,184.2105,46.01,42.55,7.5201,6.5,43.02,Competitor price is materially lower,Inventory surplus relative to forecast demand,Healthy expected demand
+25,4,2,0.258854,7.245,152,146.8599,196.33,183.56,6.5038,6.5,183.57,Competitor price is materially lower,Inventory surplus relative to forecast demand,Healthy expected demand
+9,11,4,0.173661,7.41,195,184.2105,46.01,42.55,7.5201,6.5,43.02,Competitor price is materially lower,Inventory surplus relative to forecast demand,Healthy expected demand
+9,4,2,0.173661,7.245,152,146.8599,196.33,183.56,6.5038,6.5,183.57,Competitor price is materially lower,Inventory surplus relative to forecast demand,Healthy expected demand
+22,11,4,0.099583,7.41,195,184.2105,46.01,42.55,7.5201,6.5,43.02,Competitor price is materially lower,Inventory surplus relative to forecast demand,Healthy expected demand
+22,4,2,0.099583,7.245,152,146.8599,196.33,183.56,6.5038,6.5,183.57,Competitor price is materially lower,Inventory surplus relative to forecast demand,Healthy expected demand
+15,11,4,0.076551,7.41,195,184.2105,46.01,42.55,7.5201,6.5,43.02,Competitor price is materially lower,Inventory surplus relative to forecast demand,Healthy expected demand
+15,4,2,0.076551,7.245,152,146.8599,196.33,183.56,6.5038,6.5,183.57,Competitor price is materially lower,Inventory surplus relative to forecast demand,Healthy expected demand
+18,10,4,0.420722,3.94,142,252.2843,83.02,79.13,4.6816,6.0,78.04,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+18,6,2,0.420722,3.48,79,158.908,187.5,179.33,4.3585,6.0,176.25,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+18,1,1,0.420722,3.755,159,296.4048,211.11,202.26,4.1937,6.0,198.44,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+18,15,5,0.420722,6.94,118,119.0202,204.79,196.7,3.9493,6.0,192.5,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+18,2,1,0.420722,5.175,53,71.6908,91.96,88.71,3.5305,6.0,86.44,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+18,3,1,0.420722,2.475,140,395.9596,222.36,216.56,2.6094,6.0,209.02,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+18,7,3,0.420722,4.0,56,98.0,144.69,142.16,1.747,6.0,136.01,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+5,10,4,0.418763,3.94,142,252.2843,83.02,79.13,4.6816,6.0,78.04,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+5,6,2,0.418763,3.48,79,158.908,187.5,179.33,4.3585,6.0,176.25,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+5,1,1,0.418763,3.755,159,296.4048,211.11,202.26,4.1937,6.0,198.44,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+5,15,5,0.418763,6.94,118,119.0202,204.79,196.7,3.9493,6.0,192.5,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+5,2,1,0.418763,5.175,53,71.6908,91.96,88.71,3.5305,6.0,86.44,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+5,3,1,0.418763,2.475,140,395.9596,222.36,216.56,2.6094,6.0,209.02,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+5,7,3,0.418763,4.0,56,98.0,144.69,142.16,1.747,6.0,136.01,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+12,10,4,0.395731,3.94,142,252.2843,83.02,79.13,4.6816,6.0,78.04,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+12,6,2,0.395731,3.48,79,158.908,187.5,179.33,4.3585,6.0,176.25,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+12,1,1,0.395731,3.755,159,296.4048,211.11,202.26,4.1937,6.0,198.44,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+12,15,5,0.395731,6.94,118,119.0202,204.79,196.7,3.9493,6.0,192.5,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+12,2,1,0.395731,5.175,53,71.6908,91.96,88.71,3.5305,6.0,86.44,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+12,3,1,0.395731,2.475,140,395.9596,222.36,216.56,2.6094,6.0,209.02,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+12,7,3,0.395731,4.0,56,98.0,144.69,142.16,1.747,6.0,136.01,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+10,10,4,0.378977,3.94,142,252.2843,83.02,79.13,4.6816,6.0,78.04,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+10,6,2,0.378977,3.48,79,158.908,187.5,179.33,4.3585,6.0,176.25,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+10,1,1,0.378977,3.755,159,296.4048,211.11,202.26,4.1937,6.0,198.44,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+10,15,5,0.378977,6.94,118,119.0202,204.79,196.7,3.9493,6.0,192.5,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+10,2,1,0.378977,5.175,53,71.6908,91.96,88.71,3.5305,6.0,86.44,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+10,3,1,0.378977,2.475,140,395.9596,222.36,216.56,2.6094,6.0,209.02,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+10,7,3,0.378977,4.0,56,98.0,144.69,142.16,1.747,6.0,136.01,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+3,10,4,0.376695,3.94,142,252.2843,83.02,79.13,4.6816,6.0,78.04,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+3,6,2,0.376695,3.48,79,158.908,187.5,179.33,4.3585,6.0,176.25,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+3,1,1,0.376695,3.755,159,296.4048,211.11,202.26,4.1937,6.0,198.44,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+3,15,5,0.376695,6.94,118,119.0202,204.79,196.7,3.9493,6.0,192.5,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+3,2,1,0.376695,5.175,53,71.6908,91.96,88.71,3.5305,6.0,86.44,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+3,3,1,0.376695,2.475,140,395.9596,222.36,216.56,2.6094,6.0,209.02,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+3,7,3,0.376695,4.0,56,98.0,144.69,142.16,1.747,6.0,136.01,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+6,10,4,0.373009,3.94,142,252.2843,83.02,79.13,4.6816,6.0,78.04,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+6,6,2,0.373009,3.48,79,158.908,187.5,179.33,4.3585,6.0,176.25,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+6,1,1,0.373009,3.755,159,296.4048,211.11,202.26,4.1937,6.0,198.44,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+6,15,5,0.373009,6.94,118,119.0202,204.79,196.7,3.9493,6.0,192.5,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+6,2,1,0.373009,5.175,53,71.6908,91.96,88.71,3.5305,6.0,86.44,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+6,3,1,0.373009,2.475,140,395.9596,222.36,216.56,2.6094,6.0,209.02,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+6,7,3,0.373009,4.0,56,98.0,144.69,142.16,1.747,6.0,136.01,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+16,10,4,0.349074,3.94,142,252.2843,83.02,79.13,4.6816,6.0,78.04,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+16,6,2,0.349074,3.48,79,158.908,187.5,179.33,4.3585,6.0,176.25,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+16,1,1,0.349074,3.755,159,296.4048,211.11,202.26,4.1937,6.0,198.44,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+16,15,5,0.349074,6.94,118,119.0202,204.79,196.7,3.9493,6.0,192.5,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+16,2,1,0.349074,5.175,53,71.6908,91.96,88.71,3.5305,6.0,86.44,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+16,3,1,0.349074,2.475,140,395.9596,222.36,216.56,2.6094,6.0,209.02,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+16,7,3,0.349074,4.0,56,98.0,144.69,142.16,1.747,6.0,136.01,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+11,10,4,0.331004,3.94,142,252.2843,83.02,79.13,4.6816,6.0,78.04,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+11,6,2,0.331004,3.48,79,158.908,187.5,179.33,4.3585,6.0,176.25,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+11,1,1,0.331004,3.755,159,296.4048,211.11,202.26,4.1937,6.0,198.44,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+11,15,5,0.331004,6.94,118,119.0202,204.79,196.7,3.9493,6.0,192.5,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+11,2,1,0.331004,5.175,53,71.6908,91.96,88.71,3.5305,6.0,86.44,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+11,3,1,0.331004,2.475,140,395.9596,222.36,216.56,2.6094,6.0,209.02,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+11,7,3,0.331004,4.0,56,98.0,144.69,142.16,1.747,6.0,136.01,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+1,10,4,0.304526,3.94,142,252.2843,83.02,79.13,4.6816,6.0,78.04,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+1,6,2,0.304526,3.48,79,158.908,187.5,179.33,4.3585,6.0,176.25,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+1,1,1,0.304526,3.755,159,296.4048,211.11,202.26,4.1937,6.0,198.44,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+1,15,5,0.304526,6.94,118,119.0202,204.79,196.7,3.9493,6.0,192.5,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+1,2,1,0.304526,5.175,53,71.6908,91.96,88.71,3.5305,6.0,86.44,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+1,3,1,0.304526,2.475,140,395.9596,222.36,216.56,2.6094,6.0,209.02,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+1,7,3,0.304526,4.0,56,98.0,144.69,142.16,1.747,6.0,136.01,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+25,10,4,0.258854,3.94,142,252.2843,83.02,79.13,4.6816,6.0,78.04,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+25,6,2,0.258854,3.48,79,158.908,187.5,179.33,4.3585,6.0,176.25,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+25,1,1,0.258854,3.755,159,296.4048,211.11,202.26,4.1937,6.0,198.44,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+25,15,5,0.258854,6.94,118,119.0202,204.79,196.7,3.9493,6.0,192.5,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+25,2,1,0.258854,5.175,53,71.6908,91.96,88.71,3.5305,6.0,86.44,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+25,3,1,0.258854,2.475,140,395.9596,222.36,216.56,2.6094,6.0,209.02,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+25,7,3,0.258854,4.0,56,98.0,144.69,142.16,1.747,6.0,136.01,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+9,10,4,0.173661,3.94,142,252.2843,83.02,79.13,4.6816,6.0,78.04,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+9,6,2,0.173661,3.48,79,158.908,187.5,179.33,4.3585,6.0,176.25,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+9,1,1,0.173661,3.755,159,296.4048,211.11,202.26,4.1937,6.0,198.44,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+9,15,5,0.173661,6.94,118,119.0202,204.79,196.7,3.9493,6.0,192.5,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+9,2,1,0.173661,5.175,53,71.6908,91.96,88.71,3.5305,6.0,86.44,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+9,3,1,0.173661,2.475,140,395.9596,222.36,216.56,2.6094,6.0,209.02,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+9,7,3,0.173661,4.0,56,98.0,144.69,142.16,1.747,6.0,136.01,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+22,10,4,0.099583,3.94,142,252.2843,83.02,79.13,4.6816,6.0,78.04,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+22,6,2,0.099583,3.48,79,158.908,187.5,179.33,4.3585,6.0,176.25,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+22,1,1,0.099583,3.755,159,296.4048,211.11,202.26,4.1937,6.0,198.44,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+22,15,5,0.099583,6.94,118,119.0202,204.79,196.7,3.9493,6.0,192.5,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+22,2,1,0.099583,5.175,53,71.6908,91.96,88.71,3.5305,6.0,86.44,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+22,3,1,0.099583,2.475,140,395.9596,222.36,216.56,2.6094,6.0,209.02,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+22,7,3,0.099583,4.0,56,98.0,144.69,142.16,1.747,6.0,136.01,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+15,10,4,0.076551,3.94,142,252.2843,83.02,79.13,4.6816,6.0,78.04,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+15,6,2,0.076551,3.48,79,158.908,187.5,179.33,4.3585,6.0,176.25,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+15,1,1,0.076551,3.755,159,296.4048,211.11,202.26,4.1937,6.0,198.44,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+15,15,5,0.076551,6.94,118,119.0202,204.79,196.7,3.9493,6.0,192.5,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+15,2,1,0.076551,5.175,53,71.6908,91.96,88.71,3.5305,6.0,86.44,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+15,3,1,0.076551,2.475,140,395.9596,222.36,216.56,2.6094,6.0,209.02,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+15,7,3,0.076551,4.0,56,98.0,144.69,142.16,1.747,6.0,136.01,Competitor price is slightly lower,Inventory surplus relative to forecast demand,
+18,5,2,0.420722,7.17,104,101.5342,84.03,80.15,4.6148,4.5,80.25,Competitor price is slightly lower,Inventory surplus relative to forecast demand,Healthy expected demand
+18,14,5,0.420722,7.14,149,146.0784,41.8,40.74,2.5253,4.5,39.92,Competitor price is slightly lower,Inventory surplus relative to forecast demand,Healthy expected demand
+5,5,2,0.418763,7.17,104,101.5342,84.03,80.15,4.6148,4.5,80.25,Competitor price is slightly lower,Inventory surplus relative to forecast demand,Healthy expected demand
+5,14,5,0.418763,7.14,149,146.0784,41.8,40.74,2.5253,4.5,39.92,Competitor price is slightly lower,Inventory surplus relative to forecast demand,Healthy expected demand
+12,5,2,0.395731,7.17,104,101.5342,84.03,80.15,4.6148,4.5,80.25,Competitor price is slightly lower,Inventory surplus relative to forecast demand,Healthy expected demand
+12,14,5,0.395731,7.14,149,146.0784,41.8,40.74,2.5253,4.5,39.92,Competitor price is slightly lower,Inventory surplus relative to forecast demand,Healthy expected demand
+10,5,2,0.378977,7.17,104,101.5342,84.03,80.15,4.6148,4.5,80.25,Competitor price is slightly lower,Inventory surplus relative to forecast demand,Healthy expected demand
+10,14,5,0.378977,7.14,149,146.0784,41.8,40.74,2.5253,4.5,39.92,Competitor price is slightly lower,Inventory surplus relative to forecast demand,Healthy expected demand
+3,5,2,0.376695,7.17,104,101.5342,84.03,80.15,4.6148,4.5,80.25,Competitor price is slightly lower,Inventory surplus relative to forecast demand,Healthy expected demand
+3,14,5,0.376695,7.14,149,146.0784,41.8,40.74,2.5253,4.5,39.92,Competitor price is slightly lower,Inventory surplus relative to forecast demand,Healthy expected demand
+6,5,2,0.373009,7.17,104,101.5342,84.03,80.15,4.6148,4.5,80.25,Competitor price is slightly lower,Inventory surplus relative to forecast demand,Healthy expected demand
+6,14,5,0.373009,7.14,149,146.0784,41.8,40.74,2.5253,4.5,39.92,Competitor price is slightly lower,Inventory surplus relative to forecast demand,Healthy expected demand
+16,5,2,0.349074,7.17,104,101.5342,84.03,80.15,4.6148,4.5,80.25,Competitor price is slightly lower,Inventory surplus relative to forecast demand,Healthy expected demand
+16,14,5,0.349074,7.14,149,146.0784,41.8,40.74,2.5253,4.5,39.92,Competitor price is slightly lower,Inventory surplus relative to forecast demand,Healthy expected demand
+11,5,2,0.331004,7.17,104,101.5342,84.03,80.15,4.6148,4.5,80.25,Competitor price is slightly lower,Inventory surplus relative to forecast demand,Healthy expected demand
+11,14,5,0.331004,7.14,149,146.0784,41.8,40.74,2.5253,4.5,39.92,Competitor price is slightly lower,Inventory surplus relative to forecast demand,Healthy expected demand
+1,5,2,0.304526,7.17,104,101.5342,84.03,80.15,4.6148,4.5,80.25,Competitor price is slightly lower,Inventory surplus relative to forecast demand,Healthy expected demand
+1,14,5,0.304526,7.14,149,146.0784,41.8,40.74,2.5253,4.5,39.92,Competitor price is slightly lower,Inventory surplus relative to forecast demand,Healthy expected demand
+25,5,2,0.258854,7.17,104,101.5342,84.03,80.15,4.6148,4.5,80.25,Competitor price is slightly lower,Inventory surplus relative to forecast demand,Healthy expected demand
+25,14,5,0.258854,7.14,149,146.0784,41.8,40.74,2.5253,4.5,39.92,Competitor price is slightly lower,Inventory surplus relative to forecast demand,Healthy expected demand
+9,5,2,0.173661,7.17,104,101.5342,84.03,80.15,4.6148,4.5,80.25,Competitor price is slightly lower,Inventory surplus relative to forecast demand,Healthy expected demand
+9,14,5,0.173661,7.14,149,146.0784,41.8,40.74,2.5253,4.5,39.92,Competitor price is slightly lower,Inventory surplus relative to forecast demand,Healthy expected demand
+22,5,2,0.099583,7.17,104,101.5342,84.03,80.15,4.6148,4.5,80.25,Competitor price is slightly lower,Inventory surplus relative to forecast demand,Healthy expected demand
+22,14,5,0.099583,7.14,149,146.0784,41.8,40.74,2.5253,4.5,39.92,Competitor price is slightly lower,Inventory surplus relative to forecast demand,Healthy expected demand
+15,5,2,0.076551,7.17,104,101.5342,84.03,80.15,4.6148,4.5,80.25,Competitor price is slightly lower,Inventory surplus relative to forecast demand,Healthy expected demand
+15,14,5,0.076551,7.14,149,146.0784,41.8,40.74,2.5253,4.5,39.92,Competitor price is slightly lower,Inventory surplus relative to forecast demand,Healthy expected demand

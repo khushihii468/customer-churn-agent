@@ -1,7 +1,8 @@
 from fastapi import APIRouter
 
+from retailiq_api.api.routes.analytics import router as analytics_router
 from retailiq_api.api.routes.health import router as health_router
 
 api_router = APIRouter()
 api_router.include_router(health_router, prefix="/health", tags=["health"])
-
+api_router.include_router(analytics_router, tags=["analytics"])
