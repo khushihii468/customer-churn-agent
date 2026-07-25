@@ -13,3 +13,5 @@ Milestone 6 adds churn model evaluation at `ml/evaluation/churn_model_eval.py`. 
 Milestone 7 adds demand model training at `ml/training/demand_model.py`. It fits a random forest regressor from `product_demand_features.csv` and stores serialized artifacts under `ml/artifacts/demand_model`.
 
 Milestone 8 adds the pricing recommendation engine at `ml/inference/pricing_engine.py`. It combines churn risk, demand forecast, inventory, and competitor context into batch pricing recommendations under `ml/inference/pricing_output`.
+
+Milestone 11 adds SHAP explainability at `ml/explainability/shap_explanations.py`. It generates customer and product explanation artifacts consumed by the API and dashboard.

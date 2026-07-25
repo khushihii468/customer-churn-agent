@@ -2,10 +2,15 @@ from __future__ import annotations
 
 from pydantic import BaseModel
 
+from retailiq_api.schemas.explainability import ExplanationFactor
+
 
 class CustomerRiskReason(BaseModel):
     label: str
     value: float | int
+    feature: str | None = None
+    direction: str | None = None
+    impact_score: float | None = None
 
 
 class CustomerRiskResponse(BaseModel):
@@ -30,6 +35,7 @@ class PricingRecommendationResponse(BaseModel):
     recommended_discount_pct: float
     recommended_price: float
     reasons: list[str]
+    demand_explanations: list[ExplanationFactor] = []
 
 
 class DashboardMetric(BaseModel):

@@ -7,6 +7,7 @@ from retailiq_api.schemas.analytics import (
     DashboardSummaryResponse,
     PricingRecommendationResponse,
 )
+from retailiq_api.schemas.explainability import ProductDemandExplanationResponse
 from retailiq_api.services.analytics_service import AnalyticsService, get_analytics_service
 
 router = APIRouter()
@@ -82,3 +83,24 @@ def pricing_recommendation_detail(
     if recommendation is None:
         raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="Pricing recommendation not found.")
     return PricingRecommendationResponse.model_validate(recommendation)
+
+
+@router.get(
+    "/products/{product_id}/demand-explanation",
+    response_model=ProductDemandExplanationResponse,
+)
+def product_demand_explanation(
+    product_id: int,
+    analytics_service: AnalyticsService = Depends(get_analytics_service),
+) -> ProductDemandExplanationResponse:
+    try:
+        explanation = analytics_service.get_product_demand_explanation(product_id)
+    except FileNotFoundError as exc:
+        raise HTTPException(
+            status_code=status.HTTP_503_SERVICE_UNAVAILABLE,
+            detail=str(exc),
+        ) from exc
+
+    if explanation is None:
+        raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="Demand explanation not found.")
+    return ProductDemandExplanationResponse.model_validate(explanation)

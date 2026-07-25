@@ -24,8 +24,20 @@ export type DashboardSummaryResponse = {
 };
 
 export type CustomerRiskReason = {
+  feature?: string;
   label: string;
   value: number;
+  direction?: string;
+  impact_score?: number;
+};
+
+export type ExplanationFactor = {
+  feature: string;
+  label: string;
+  feature_value: number;
+  shap_value: number;
+  direction: string;
+  impact_score: number;
 };
 
 export type CustomerRiskResponse = {
@@ -50,4 +62,5 @@ export type PricingRecommendationResponse = {
   recommended_discount_pct: number;
   recommended_price: number;
   reasons: string[];
+  demand_explanations: ExplanationFactor[];
 };

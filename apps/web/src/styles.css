@@ -303,6 +303,11 @@ button {
   font-size: 1rem;
 }
 
+.driver-list h3 {
+  margin: 0 0 10px;
+  font-size: 1rem;
+}
+
 .risk-banner {
   width: fit-content;
   margin-bottom: 14px;

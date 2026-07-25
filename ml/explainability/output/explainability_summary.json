@@ -1,0 +1,14 @@
+{
+  "config": {
+    "churn_model_path": "ml/artifacts/churn_model/churn_model.joblib",
+    "demand_model_path": "ml/artifacts/demand_model/demand_model.joblib",
+    "customer_features_path": "data/processed/features/sample_check/customer_churn_features.csv",
+    "product_features_path": "data/processed/features/sample_check/product_demand_features.csv",
+    "output_dir": "ml/explainability/output"
+  },
+  "customer_explanation_count": 25,
+  "product_explanation_count": 15,
+  "customer_output_path": "ml/explainability/output/customer_churn_explanations.json",
+  "product_output_path": "ml/explainability/output/product_demand_explanations.json",
+  "shap_version": "0.35.0"
+}

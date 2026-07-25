@@ -1,0 +1,952 @@
+{
+  "1": {
+    "customer_id": 1,
+    "prediction": 0.304526,
+    "top_factors": [
+      {
+        "feature": "inactivity_days",
+        "label": "Inactivity days",
+        "feature_value": 0.0,
+        "shap_value": -0.474879,
+        "direction": "decreases_risk",
+        "impact_score": 0.474879
+      },
+      {
+        "feature": "coupon_engagement_rate_last_30d",
+        "label": "Coupon engagement rate",
+        "feature_value": 0.0,
+        "shap_value": 0.329348,
+        "direction": "increases_risk",
+        "impact_score": 0.329348
+      },
+      {
+        "feature": "tenure_days",
+        "label": "Customer tenure",
+        "feature_value": 94.0,
+        "shap_value": -0.177154,
+        "direction": "decreases_risk",
+        "impact_score": 0.177154
+      },
+      {
+        "feature": "discount_dependency_ratio_last_30d",
+        "label": "Discount dependency ratio",
+        "feature_value": 0.0,
+        "shap_value": -0.070861,
+        "direction": "decreases_risk",
+        "impact_score": 0.070861
+      }
+    ]
+  },
+  "2": {
+    "customer_id": 2,
+    "prediction": 0.516702,
+    "top_factors": [
+      {
+        "feature": "inactivity_days",
+        "label": "Inactivity days",
+        "feature_value": 3.0,
+        "shap_value": 0.334574,
+        "direction": "increases_risk",
+        "impact_score": 0.334574
+      },
+      {
+        "feature": "coupon_engagement_rate_last_30d",
+        "label": "Coupon engagement rate",
+        "feature_value": 0.0,
+        "shap_value": 0.329348,
+        "direction": "increases_risk",
+        "impact_score": 0.329348
+      },
+      {
+        "feature": "tenure_days",
+        "label": "Customer tenure",
+        "feature_value": 104.0,
+        "shap_value": -0.106855,
+        "direction": "decreases_risk",
+        "impact_score": 0.106855
+      },
+      {
+        "feature": "discount_dependency_ratio_last_30d",
+        "label": "Discount dependency ratio",
+        "feature_value": 0.0,
+        "shap_value": -0.070861,
+        "direction": "decreases_risk",
+        "impact_score": 0.070861
+      }
+    ]
+  },
+  "3": {
+    "customer_id": 3,
+    "prediction": 0.376695,
+    "top_factors": [
+      {
+        "feature": "inactivity_days",
+        "label": "Inactivity days",
+        "feature_value": 0.0,
+        "shap_value": -0.474879,
+        "direction": "decreases_risk",
+        "impact_score": 0.474879
+      },
+      {
+        "feature": "coupon_engagement_rate_last_30d",
+        "label": "Coupon engagement rate",
+        "feature_value": 0.0,
+        "shap_value": 0.329348,
+        "direction": "increases_risk",
+        "impact_score": 0.329348
+      },
+      {
+        "feature": "tenure_days",
+        "label": "Customer tenure",
+        "feature_value": 138.0,
+        "shap_value": 0.132162,
+        "direction": "increases_risk",
+        "impact_score": 0.132162
+      },
+      {
+        "feature": "discount_dependency_ratio_last_30d",
+        "label": "Discount dependency ratio",
+        "feature_value": 0.0,
+        "shap_value": -0.070861,
+        "direction": "decreases_risk",
+        "impact_score": 0.070861
+      }
+    ]
+  },
+  "4": {
+    "customer_id": 4,
+    "prediction": 0.512104,
+    "top_factors": [
+      {
+        "feature": "inactivity_days",
+        "label": "Inactivity days",
+        "feature_value": 4.0,
+        "shap_value": 0.604392,
+        "direction": "increases_risk",
+        "impact_score": 0.604392
+      },
+      {
+        "feature": "tenure_days",
+        "label": "Customer tenure",
+        "feature_value": 63.0,
+        "shap_value": -0.395081,
+        "direction": "decreases_risk",
+        "impact_score": 0.395081
+      },
+      {
+        "feature": "coupon_engagement_rate_last_30d",
+        "label": "Coupon engagement rate",
+        "feature_value": 0.0,
+        "shap_value": 0.329348,
+        "direction": "increases_risk",
+        "impact_score": 0.329348
+      },
+      {
+        "feature": "discount_dependency_ratio_last_30d",
+        "label": "Discount dependency ratio",
+        "feature_value": 0.0,
+        "shap_value": -0.070861,
+        "direction": "decreases_risk",
+        "impact_score": 0.070861
+      }
+    ]
+  },
+  "5": {
+    "customer_id": 5,
+    "prediction": 0.418763,
+    "top_factors": [
+      {
+        "feature": "inactivity_days",
+        "label": "Inactivity days",
+        "feature_value": 0.0,
+        "shap_value": -0.474879,
+        "direction": "decreases_risk",
+        "impact_score": 0.474879
+      },
+      {
+        "feature": "coupon_engagement_rate_last_30d",
+        "label": "Coupon engagement rate",
+        "feature_value": 0.0,
+        "shap_value": 0.329348,
+        "direction": "increases_risk",
+        "impact_score": 0.329348
+      },
+      {
+        "feature": "tenure_days",
+        "label": "Customer tenure",
+        "feature_value": 163.0,
+        "shap_value": 0.30791,
+        "direction": "increases_risk",
+        "impact_score": 0.30791
+      },
+      {
+        "feature": "discount_dependency_ratio_last_30d",
+        "label": "Discount dependency ratio",
+        "feature_value": 0.0,
+        "shap_value": -0.070861,
+        "direction": "decreases_risk",
+        "impact_score": 0.070861
+      }
+    ]
+  },
+  "6": {
+    "customer_id": 6,
+    "prediction": 0.373009,
+    "top_factors": [
+      {
+        "feature": "tenure_days",
+        "label": "Customer tenure",
+        "feature_value": 59.0,
+        "shap_value": -0.423201,
+        "direction": "decreases_risk",
+        "impact_score": 0.423201
+      },
+      {
+        "feature": "coupon_engagement_rate_last_30d",
+        "label": "Coupon engagement rate",
+        "feature_value": 0.0,
+        "shap_value": 0.329348,
+        "direction": "increases_risk",
+        "impact_score": 0.329348
+      },
+      {
+        "feature": "discount_dependency_ratio_last_30d",
+        "label": "Discount dependency ratio",
+        "feature_value": 0.0,
+        "shap_value": -0.070861,
+        "direction": "decreases_risk",
+        "impact_score": 0.070861
+      },
+      {
+        "feature": "inactivity_days",
+        "label": "Inactivity days",
+        "feature_value": 2.0,
+        "shap_value": 0.064756,
+        "direction": "increases_risk",
+        "impact_score": 0.064756
+      }
+    ]
+  },
+  "7": {
+    "customer_id": 7,
+    "prediction": 0.507921,
+    "top_factors": [
+      {
+        "feature": "inactivity_days",
+        "label": "Inactivity days",
+        "feature_value": 3.0,
+        "shap_value": 0.334574,
+        "direction": "increases_risk",
+        "impact_score": 0.334574
+      },
+      {
+        "feature": "coupon_engagement_rate_last_30d",
+        "label": "Coupon engagement rate",
+        "feature_value": 0.0,
+        "shap_value": 0.329348,
+        "direction": "increases_risk",
+        "impact_score": 0.329348
+      },
+      {
+        "feature": "tenure_days",
+        "label": "Customer tenure",
+        "feature_value": 99.0,
+        "shap_value": -0.142004,
+        "direction": "decreases_risk",
+        "impact_score": 0.142004
+      },
+      {
+        "feature": "discount_dependency_ratio_last_30d",
+        "label": "Discount dependency ratio",
+        "feature_value": 0.0,
+        "shap_value": -0.070861,
+        "direction": "decreases_risk",
+        "impact_score": 0.070861
+      }
+    ]
+  },
+  "8": {
+    "customer_id": 8,
+    "prediction": 0.483739,
+    "top_factors": [
+      {
+        "feature": "coupon_engagement_rate_last_30d",
+        "label": "Coupon engagement rate",
+        "feature_value": 0.0,
+        "shap_value": 0.329348,
+        "direction": "increases_risk",
+        "impact_score": 0.329348
+      },
+      {
+        "feature": "tenure_days",
+        "label": "Customer tenure",
+        "feature_value": 162.0,
+        "shap_value": 0.30088,
+        "direction": "increases_risk",
+        "impact_score": 0.30088
+      },
+      {
+        "feature": "inactivity_days",
+        "label": "Inactivity days",
+        "feature_value": 1.0,
+        "shap_value": -0.205062,
+        "direction": "decreases_risk",
+        "impact_score": 0.205062
+      },
+      {
+        "feature": "discount_dependency_ratio_last_30d",
+        "label": "Discount dependency ratio",
+        "feature_value": 0.0,
+        "shap_value": -0.070861,
+        "direction": "decreases_risk",
+        "impact_score": 0.070861
+      }
+    ]
+  },
+  "9": {
+    "customer_id": 9,
+    "prediction": 0.173661,
+    "top_factors": [
+      {
+        "feature": "coupon_engagement_rate_last_30d",
+        "label": "Coupon engagement rate",
+        "feature_value": 0.1,
+        "shap_value": -1.550062,
+        "direction": "decreases_risk",
+        "impact_score": 1.550062
+      },
+      {
+        "feature": "tenure_days",
+        "label": "Customer tenure",
+        "feature_value": 182.0,
+        "shap_value": 0.441479,
+        "direction": "increases_risk",
+        "impact_score": 0.441479
+      },
+      {
+        "feature": "sessions_last_30d",
+        "label": "Recent session count",
+        "feature_value": 2.0,
+        "shap_value": -0.162357,
+        "direction": "decreases_risk",
+        "impact_score": 0.162357
+      },
+      {
+        "feature": "events_last_30d",
+        "label": "Recent event volume",
+        "feature_value": 10.0,
+        "shap_value": 0.126101,
+        "direction": "increases_risk",
+        "impact_score": 0.126101
+      }
+    ]
+  },
+  "10": {
+    "customer_id": 10,
+    "prediction": 0.378977,
+    "top_factors": [
+      {
+        "feature": "coupon_engagement_rate_last_30d",
+        "label": "Coupon engagement rate",
+        "feature_value": 0.0,
+        "shap_value": 0.329348,
+        "direction": "increases_risk",
+        "impact_score": 0.329348
+      },
+      {
+        "feature": "inactivity_days",
+        "label": "Inactivity days",
+        "feature_value": 1.0,
+        "shap_value": -0.205062,
+        "direction": "decreases_risk",
+        "impact_score": 0.205062
+      },
+      {
+        "feature": "tenure_days",
+        "label": "Customer tenure",
+        "feature_value": 101.0,
+        "shap_value": -0.127944,
+        "direction": "decreases_risk",
+        "impact_score": 0.127944
+      },
+      {
+        "feature": "discount_dependency_ratio_last_30d",
+        "label": "Discount dependency ratio",
+        "feature_value": 0.0,
+        "shap_value": -0.070861,
+        "direction": "decreases_risk",
+        "impact_score": 0.070861
+      }
+    ]
+  },
+  "11": {
+    "customer_id": 11,
+    "prediction": 0.331004,
+    "top_factors": [
+      {
+        "feature": "coupon_engagement_rate_last_30d",
+        "label": "Coupon engagement rate",
+        "feature_value": 0.0,
+        "shap_value": 0.329348,
+        "direction": "increases_risk",
+        "impact_score": 0.329348
+      },
+      {
+        "feature": "tenure_days",
+        "label": "Customer tenure",
+        "feature_value": 73.0,
+        "shap_value": -0.324782,
+        "direction": "decreases_risk",
+        "impact_score": 0.324782
+      },
+      {
+        "feature": "inactivity_days",
+        "label": "Inactivity days",
+        "feature_value": 1.0,
+        "shap_value": -0.205062,
+        "direction": "decreases_risk",
+        "impact_score": 0.205062
+      },
+      {
+        "feature": "discount_dependency_ratio_last_30d",
+        "label": "Discount dependency ratio",
+        "feature_value": 0.0,
+        "shap_value": -0.070861,
+        "direction": "decreases_risk",
+        "impact_score": 0.070861
+      }
+    ]
+  },
+  "12": {
+    "customer_id": 12,
+    "prediction": 0.395731,
+    "top_factors": [
+      {
+        "feature": "coupon_engagement_rate_last_30d",
+        "label": "Coupon engagement rate",
+        "feature_value": 0.0714,
+        "shap_value": -1.012551,
+        "direction": "decreases_risk",
+        "impact_score": 1.012551
+      },
+      {
+        "feature": "inactivity_days",
+        "label": "Inactivity days",
+        "feature_value": 5.0,
+        "shap_value": 0.87421,
+        "direction": "increases_risk",
+        "impact_score": 0.87421
+      },
+      {
+        "feature": "events_last_30d",
+        "label": "Recent event volume",
+        "feature_value": 14.0,
+        "shap_value": 0.196945,
+        "direction": "increases_risk",
+        "impact_score": 0.196945
+      },
+      {
+        "feature": "sessions_last_30d",
+        "label": "Recent session count",
+        "feature_value": 2.0,
+        "shap_value": -0.162357,
+        "direction": "decreases_risk",
+        "impact_score": 0.162357
+      }
+    ]
+  },
+  "13": {
+    "customer_id": 13,
+    "prediction": 0.781219,
+    "top_factors": [
+      {
+        "feature": "discount_dependency_ratio_last_30d",
+        "label": "Discount dependency ratio",
+        "feature_value": 0.1026,
+        "shap_value": 0.971926,
+        "direction": "increases_risk",
+        "impact_score": 0.971926
+      },
+      {
+        "feature": "orders_last_30d",
+        "label": "Recent order count",
+        "feature_value": 1.0,
+        "shap_value": 0.670433,
+        "direction": "increases_risk",
+        "impact_score": 0.670433
+      },
+      {
+        "feature": "tenure_days",
+        "label": "Customer tenure",
+        "feature_value": 47.0,
+        "shap_value": -0.50756,
+        "direction": "decreases_risk",
+        "impact_score": 0.50756
+      },
+      {
+        "feature": "coupon_engagement_rate_last_30d",
+        "label": "Coupon engagement rate",
+        "feature_value": 0.0,
+        "shap_value": 0.329348,
+        "direction": "increases_risk",
+        "impact_score": 0.329348
+      }
+    ]
+  },
+  "14": {
+    "customer_id": 14,
+    "prediction": 0.630297,
+    "top_factors": [
+      {
+        "feature": "inactivity_days",
+        "label": "Inactivity days",
+        "feature_value": 4.0,
+        "shap_value": 0.604392,
+        "direction": "increases_risk",
+        "impact_score": 0.604392
+      },
+      {
+        "feature": "coupon_engagement_rate_last_30d",
+        "label": "Coupon engagement rate",
+        "feature_value": 0.0,
+        "shap_value": 0.329348,
+        "direction": "increases_risk",
+        "impact_score": 0.329348
+      },
+      {
+        "feature": "tenure_days",
+        "label": "Customer tenure",
+        "feature_value": 132.0,
+        "shap_value": 0.089983,
+        "direction": "increases_risk",
+        "impact_score": 0.089983
+      },
+      {
+        "feature": "discount_dependency_ratio_last_30d",
+        "label": "Discount dependency ratio",
+        "feature_value": 0.0,
+        "shap_value": -0.070861,
+        "direction": "decreases_risk",
+        "impact_score": 0.070861
+      }
+    ]
+  },
+  "15": {
+    "customer_id": 15,
+    "prediction": 0.076551,
+    "top_factors": [
+      {
+        "feature": "coupon_engagement_rate_last_30d",
+        "label": "Coupon engagement rate",
+        "feature_value": 0.1,
+        "shap_value": -1.550062,
+        "direction": "decreases_risk",
+        "impact_score": 1.550062
+      },
+      {
+        "feature": "inactivity_days",
+        "label": "Inactivity days",
+        "feature_value": 0.0,
+        "shap_value": -0.474879,
+        "direction": "decreases_risk",
+        "impact_score": 0.474879
+      },
+      {
+        "feature": "events_last_30d",
+        "label": "Recent event volume",
+        "feature_value": 10.0,
+        "shap_value": 0.126101,
+        "direction": "increases_risk",
+        "impact_score": 0.126101
+      },
+      {
+        "feature": "discount_dependency_ratio_last_30d",
+        "label": "Discount dependency ratio",
+        "feature_value": 0.0,
+        "shap_value": -0.070861,
+        "direction": "decreases_risk",
+        "impact_score": 0.070861
+      }
+    ]
+  },
+  "16": {
+    "customer_id": 16,
+    "prediction": 0.349074,
+    "top_factors": [
+      {
+        "feature": "inactivity_days",
+        "label": "Inactivity days",
+        "feature_value": 0.0,
+        "shap_value": -0.474879,
+        "direction": "decreases_risk",
+        "impact_score": 0.474879
+      },
+      {
+        "feature": "coupon_engagement_rate_last_30d",
+        "label": "Coupon engagement rate",
+        "feature_value": 0.0,
+        "shap_value": 0.329348,
+        "direction": "increases_risk",
+        "impact_score": 0.329348
+      },
+      {
+        "feature": "discount_dependency_ratio_last_30d",
+        "label": "Discount dependency ratio",
+        "feature_value": 0.0,
+        "shap_value": -0.070861,
+        "direction": "decreases_risk",
+        "impact_score": 0.070861
+      },
+      {
+        "feature": "orders_last_30d",
+        "label": "Recent order count",
+        "feature_value": 0.0,
+        "shap_value": -0.058298,
+        "direction": "decreases_risk",
+        "impact_score": 0.058298
+      }
+    ]
+  },
+  "17": {
+    "customer_id": 17,
+    "prediction": 0.978772,
+    "top_factors": [
+      {
+        "feature": "net_revenue_last_30d",
+        "label": "Recent net revenue",
+        "feature_value": 824.88,
+        "shap_value": 0.696949,
+        "direction": "increases_risk",
+        "impact_score": 0.696949
+      },
+      {
+        "feature": "average_order_value_last_30d",
+        "label": "Average order value",
+        "feature_value": 824.88,
+        "shap_value": 0.696949,
+        "direction": "increases_risk",
+        "impact_score": 0.696949
+      },
+      {
+        "feature": "discount_amount_last_30d",
+        "label": "Recent discount amount",
+        "feature_value": 63.75,
+        "shap_value": 0.695686,
+        "direction": "increases_risk",
+        "impact_score": 0.695686
+      },
+      {
+        "feature": "average_items_per_order_last_30d",
+        "label": "Average items per order",
+        "feature_value": 5.0,
+        "shap_value": 0.693752,
+        "direction": "increases_risk",
+        "impact_score": 0.693752
+      }
+    ]
+  },
+  "18": {
+    "customer_id": 18,
+    "prediction": 0.420722,
+    "top_factors": [
+      {
+        "feature": "tenure_days",
+        "label": "Customer tenure",
+        "feature_value": 49.0,
+        "shap_value": -0.4935,
+        "direction": "decreases_risk",
+        "impact_score": 0.4935
+      },
+      {
+        "feature": "inactivity_days",
+        "label": "Inactivity days",
+        "feature_value": 3.0,
+        "shap_value": 0.334574,
+        "direction": "increases_risk",
+        "impact_score": 0.334574
+      },
+      {
+        "feature": "coupon_engagement_rate_last_30d",
+        "label": "Coupon engagement rate",
+        "feature_value": 0.0,
+        "shap_value": 0.329348,
+        "direction": "increases_risk",
+        "impact_score": 0.329348
+      },
+      {
+        "feature": "discount_dependency_ratio_last_30d",
+        "label": "Discount dependency ratio",
+        "feature_value": 0.0,
+        "shap_value": -0.070861,
+        "direction": "decreases_risk",
+        "impact_score": 0.070861
+      }
+    ]
+  },
+  "19": {
+    "customer_id": 19,
+    "prediction": 0.465543,
+    "top_factors": [
+      {
+        "feature": "tenure_days",
+        "label": "Customer tenure",
+        "feature_value": 190.0,
+        "shap_value": 0.497718,
+        "direction": "increases_risk",
+        "impact_score": 0.497718
+      },
+      {
+        "feature": "inactivity_days",
+        "label": "Inactivity days",
+        "feature_value": 0.0,
+        "shap_value": -0.474879,
+        "direction": "decreases_risk",
+        "impact_score": 0.474879
+      },
+      {
+        "feature": "coupon_engagement_rate_last_30d",
+        "label": "Coupon engagement rate",
+        "feature_value": 0.0,
+        "shap_value": 0.329348,
+        "direction": "increases_risk",
+        "impact_score": 0.329348
+      },
+      {
+        "feature": "discount_dependency_ratio_last_30d",
+        "label": "Discount dependency ratio",
+        "feature_value": 0.0,
+        "shap_value": -0.070861,
+        "direction": "decreases_risk",
+        "impact_score": 0.070861
+      }
+    ]
+  },
+  "20": {
+    "customer_id": 20,
+    "prediction": 0.583782,
+    "top_factors": [
+      {
+        "feature": "tenure_days",
+        "label": "Customer tenure",
+        "feature_value": 181.0,
+        "shap_value": 0.434449,
+        "direction": "increases_risk",
+        "impact_score": 0.434449
+      },
+      {
+        "feature": "coupon_engagement_rate_last_30d",
+        "label": "Coupon engagement rate",
+        "feature_value": 0.0,
+        "shap_value": 0.329348,
+        "direction": "increases_risk",
+        "impact_score": 0.329348
+      },
+      {
+        "feature": "discount_dependency_ratio_last_30d",
+        "label": "Discount dependency ratio",
+        "feature_value": 0.0,
+        "shap_value": -0.070861,
+        "direction": "decreases_risk",
+        "impact_score": 0.070861
+      },
+      {
+        "feature": "inactivity_days",
+        "label": "Inactivity days",
+        "feature_value": 2.0,
+        "shap_value": 0.064756,
+        "direction": "increases_risk",
+        "impact_score": 0.064756
+      }
+    ]
+  },
+  "21": {
+    "customer_id": 21,
+    "prediction": 0.453673,
+    "top_factors": [
+      {
+        "feature": "inactivity_days",
+        "label": "Inactivity days",
+        "feature_value": 0.0,
+        "shap_value": -0.474879,
+        "direction": "decreases_risk",
+        "impact_score": 0.474879
+      },
+      {
+        "feature": "tenure_days",
+        "label": "Customer tenure",
+        "feature_value": 180.0,
+        "shap_value": 0.427419,
+        "direction": "increases_risk",
+        "impact_score": 0.427419
+      },
+      {
+        "feature": "coupon_engagement_rate_last_30d",
+        "label": "Coupon engagement rate",
+        "feature_value": 0.0,
+        "shap_value": 0.329348,
+        "direction": "increases_risk",
+        "impact_score": 0.329348
+      },
+      {
+        "feature": "events_last_30d",
+        "label": "Recent event volume",
+        "feature_value": 7.0,
+        "shap_value": 0.072969,
+        "direction": "increases_risk",
+        "impact_score": 0.072969
+      }
+    ]
+  },
+  "22": {
+    "customer_id": 22,
+    "prediction": 0.099583,
+    "top_factors": [
+      {
+        "feature": "coupon_engagement_rate_last_30d",
+        "label": "Coupon engagement rate",
+        "feature_value": 0.1667,
+        "shap_value": -2.803628,
+        "direction": "decreases_risk",
+        "impact_score": 2.803628
+      },
+      {
+        "feature": "inactivity_days",
+        "label": "Inactivity days",
+        "feature_value": 6.0,
+        "shap_value": 1.144028,
+        "direction": "increases_risk",
+        "impact_score": 1.144028
+      },
+      {
+        "feature": "tenure_days",
+        "label": "Customer tenure",
+        "feature_value": 96.0,
+        "shap_value": -0.163094,
+        "direction": "decreases_risk",
+        "impact_score": 0.163094
+      },
+      {
+        "feature": "events_last_30d",
+        "label": "Recent event volume",
+        "feature_value": 12.0,
+        "shap_value": 0.161523,
+        "direction": "increases_risk",
+        "impact_score": 0.161523
+      }
+    ]
+  },
+  "23": {
+    "customer_id": 23,
+    "prediction": 0.674877,
+    "top_factors": [
+      {
+        "feature": "inactivity_days",
+        "label": "Inactivity days",
+        "feature_value": 4.0,
+        "shap_value": 0.604392,
+        "direction": "increases_risk",
+        "impact_score": 0.604392
+      },
+      {
+        "feature": "coupon_engagement_rate_last_30d",
+        "label": "Coupon engagement rate",
+        "feature_value": 0.0,
+        "shap_value": 0.329348,
+        "direction": "increases_risk",
+        "impact_score": 0.329348
+      },
+      {
+        "feature": "tenure_days",
+        "label": "Customer tenure",
+        "feature_value": 160.0,
+        "shap_value": 0.28682,
+        "direction": "increases_risk",
+        "impact_score": 0.28682
+      },
+      {
+        "feature": "discount_dependency_ratio_last_30d",
+        "label": "Discount dependency ratio",
+        "feature_value": 0.0,
+        "shap_value": -0.070861,
+        "direction": "decreases_risk",
+        "impact_score": 0.070861
+      }
+    ]
+  },
+  "24": {
+    "customer_id": 24,
+    "prediction": 0.52589,
+    "top_factors": [
+      {
+        "feature": "tenure_days",
+        "label": "Customer tenure",
+        "feature_value": 186.0,
+        "shap_value": 0.469598,
+        "direction": "increases_risk",
+        "impact_score": 0.469598
+      },
+      {
+        "feature": "coupon_engagement_rate_last_30d",
+        "label": "Coupon engagement rate",
+        "feature_value": 0.0,
+        "shap_value": 0.329348,
+        "direction": "increases_risk",
+        "impact_score": 0.329348
+      },
+      {
+        "feature": "inactivity_days",
+        "label": "Inactivity days",
+        "feature_value": 1.0,
+        "shap_value": -0.205062,
+        "direction": "decreases_risk",
+        "impact_score": 0.205062
+      },
+      {
+        "feature": "discount_dependency_ratio_last_30d",
+        "label": "Discount dependency ratio",
+        "feature_value": 0.0,
+        "shap_value": -0.070861,
+        "direction": "decreases_risk",
+        "impact_score": 0.070861
+      }
+    ]
+  },
+  "25": {
+    "customer_id": 25,
+    "prediction": 0.258854,
+    "top_factors": [
+      {
+        "feature": "inactivity_days",
+        "label": "Inactivity days",
+        "feature_value": 0.0,
+        "shap_value": -0.474879,
+        "direction": "decreases_risk",
+        "impact_score": 0.474879
+      },
+      {
+        "feature": "tenure_days",
+        "label": "Customer tenure",
+        "feature_value": 60.0,
+        "shap_value": -0.416171,
+        "direction": "decreases_risk",
+        "impact_score": 0.416171
+      },
+      {
+        "feature": "coupon_engagement_rate_last_30d",
+        "label": "Coupon engagement rate",
+        "feature_value": 0.0,
+        "shap_value": 0.329348,
+        "direction": "increases_risk",
+        "impact_score": 0.329348
+      },
+      {
+        "feature": "discount_dependency_ratio_last_30d",
+        "label": "Discount dependency ratio",
+        "feature_value": 0.0,
+        "shap_value": -0.070861,
+        "direction": "decreases_risk",
+        "impact_score": 0.070861
+      }
+    ]
+  }
+}

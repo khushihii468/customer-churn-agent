@@ -25,6 +25,8 @@ class AnalyticsService:
         self._pricing_summary_path = REPO_ROOT / "ml/inference/pricing_output/pricing_summary.json"
         self._churn_evaluation_path = REPO_ROOT / "ml/evaluation/churn_model/evaluation_summary.json"
         self._demand_training_summary_path = REPO_ROOT / "ml/artifacts/demand_model/training_summary.json"
+        self._customer_explanations_path = REPO_ROOT / "ml/explainability/output/customer_churn_explanations.json"
+        self._product_explanations_path = REPO_ROOT / "ml/explainability/output/product_demand_explanations.json"
 
     def _ensure_exists(self, path: Path) -> None:
         if not path.exists():
@@ -58,6 +60,16 @@ class AnalyticsService:
         self._ensure_exists(self._demand_training_summary_path)
         return _read_json(self._demand_training_summary_path)
 
+    @lru_cache(maxsize=1)
+    def get_customer_explanations(self) -> dict[str, object]:
+        self._ensure_exists(self._customer_explanations_path)
+        return _read_json(self._customer_explanations_path)
+
+    @lru_cache(maxsize=1)
+    def get_product_explanations(self) -> dict[str, object]:
+        self._ensure_exists(self._product_explanations_path)
+        return _read_json(self._product_explanations_path)
+
     def get_customer_risk(self, customer_id: int) -> dict[str, object] | None:
         features = self.get_customer_features().get(customer_id)
         if features is None:
@@ -73,22 +85,21 @@ class AnalyticsService:
         inactivity_days = int(features["inactivity_days"])
         cart_abandonment_rate = float(features["cart_abandonment_rate_last_30d"])
         discount_dependency_ratio = float(features["discount_dependency_ratio_last_30d"])
-        orders_last_30d = int(features["orders_last_30d"])
-        coupon_engagement_rate = float(features["coupon_engagement_rate_last_30d"])
-
-        reasons = [
-            {"label": "Long inactivity", "value": inactivity_days},
-            {"label": "High cart abandonment", "value": round(cart_abandonment_rate, 4)},
-            {"label": "Heavy discount dependence", "value": round(discount_dependency_ratio, 4)},
-            {"label": "Low recent purchase frequency", "value": orders_last_30d},
-            {"label": "Frequent coupon engagement", "value": round(coupon_engagement_rate, 4)},
-        ]
-        reasons.sort(
-            key=lambda item: (
-                item["label"] != "Long inactivity",
-                -float(item["value"]) if isinstance(item["value"], float) else -int(item["value"]),
-            )
-        )
+        explanation = self.get_customer_explanations().get(str(customer_id))
+        reasons = []
+        if explanation is not None:
+            for factor in explanation["top_factors"]:
+                reasons.append(
+                    {
+                        "label": factor["label"],
+                        "value": factor["feature_value"],
+                        "feature": factor["feature"],
+                        "direction": factor["direction"],
+                        "impact_score": factor["impact_score"],
+                    }
+                )
+        else:
+            reasons.append({"label": "Inactivity days", "value": inactivity_days})
 
         if churn_probability >= 0.75:
             risk_level = "high"
@@ -136,6 +147,9 @@ class AnalyticsService:
                     "recommended_discount_pct": float(row["recommended_discount_pct"]),
                     "recommended_price": float(row["recommended_price"]),
                     "reasons": [reason for reason in [row["reason_1"], row["reason_2"], row["reason_3"]] if reason],
+                    "demand_explanations": self.get_product_explanations()
+                    .get(str(product_id), {})
+                    .get("top_factors", [])[:3],
                 }
         return None
 
@@ -163,10 +177,19 @@ class AnalyticsService:
                 "recommended_discount_pct": float(row["recommended_discount_pct"]),
                 "recommended_price": float(row["recommended_price"]),
                 "reasons": [reason for reason in [row["reason_1"], row["reason_2"], row["reason_3"]] if reason],
+                "demand_explanations": self.get_product_explanations()
+                .get(row["product_id"], {})
+                .get("top_factors", [])[:3],
             }
             for row in rows[:limit]
         ]
         return recommendations
+
+    def get_product_demand_explanation(self, product_id: int) -> dict[str, object] | None:
+        explanation = self.get_product_explanations().get(str(product_id))
+        if explanation is None:
+            return None
+        return explanation
 
     def get_dashboard_summary(self) -> dict[str, object]:
         churn_eval = self.get_churn_evaluation_summary()

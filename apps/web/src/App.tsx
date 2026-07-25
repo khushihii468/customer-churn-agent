@@ -256,7 +256,10 @@ export function App() {
                 <ul className="reason-list">
                   {customerRisk.top_reasons.map((reason) => (
                     <li key={reason.label}>
-                      <span>{reason.label}</span>
+                      <span>
+                        {reason.label}
+                        {reason.direction ? ` • ${reason.direction.replaceAll("_", " ")}` : ""}
+                      </span>
                       <strong>{reason.value}</strong>
                     </li>
                   ))}
@@ -361,6 +364,20 @@ export function App() {
                     {reason}
                   </span>
                 ))}
+              </div>
+              <div className="driver-list">
+                <h3>Demand model drivers</h3>
+                <ul className="reason-list">
+                  {selectedRecommendation.demand_explanations.map((factor) => (
+                    <li key={factor.feature}>
+                      <span>
+                        {factor.label}
+                        {` • ${factor.direction.replaceAll("_", " ")}`}
+                      </span>
+                      <strong>{factor.feature_value}</strong>
+                    </li>
+                  ))}
+                </ul>
               </div>
               <div className="comparison-track">
                 <div className="comparison-row">

@@ -9,6 +9,7 @@ Milestone 10 adds the first React + TypeScript analytics dashboard for RetailIQ.
 - customer risk detail and explainability panel
 - pricing opportunities for the selected customer
 - pricing recommendation detail view
+- SHAP-based model drivers for churn and demand
 
 ## Manual setup
 
@@ -40,4 +41,13 @@ VITE_API_BASE_URL=http://localhost:8000/api/v1 npm run dev
 
 ```bash
 npm run build
+```
+
+## Verification
+
+Use the repo-level verification targets from the repository root:
+
+```bash
+make web-build
+make verify-all
 ```

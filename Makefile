@@ -1,6 +1,6 @@
 API_DIR=apps/api
 
-.PHONY: api-install api-run api-test api-lint db-migrate db-seed synthetic-data synthetic-data-test feature-pipeline feature-pipeline-test churn-train churn-train-test churn-eval churn-eval-test demand-train demand-train-test pricing-engine pricing-engine-test
+.PHONY: api-install api-run api-test api-lint db-migrate db-seed synthetic-data synthetic-data-test feature-pipeline feature-pipeline-test churn-train churn-train-test churn-eval churn-eval-test demand-train demand-train-test pricing-engine pricing-engine-test shap-explain shap-explain-test ml-test web-build verify-all
 
 api-install:
 	cd $(API_DIR) && uv sync --dev
@@ -55,3 +55,20 @@ pricing-engine:
 
 pricing-engine-test:
 	python3 -m unittest tests/test_pricing_engine.py
+
+shap-explain:
+	python3 -m ml.explainability.shap_explanations --churn-model-path ml/artifacts/churn_model/churn_model.joblib --demand-model-path ml/artifacts/demand_model/demand_model.joblib --customer-features-path data/processed/features/sample_check/customer_churn_features.csv --product-features-path data/processed/features/sample_check/product_demand_features.csv --output-dir ml/explainability/output
+
+shap-explain-test:
+	python3 -m unittest tests/test_shap_explanations.py
+
+ml-test:
+	python3 -m unittest discover -s tests -p 'test_*.py'
+
+web-build:
+	cd apps/web && npm run build
+
+verify-all:
+	python3 -m unittest discover -s tests -p 'test_*.py'
+	cd $(API_DIR) && uv run pytest
+	cd apps/web && npm run build

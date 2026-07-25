@@ -13,6 +13,7 @@ class Settings(BaseSettings):
     project_name: str = Field(default="RetailIQ API")
     environment: str = Field(default="development")
     api_v1_prefix: str = Field(default="/api/v1")
+    cors_allowed_origins: str = Field(default="http://localhost:5173,http://127.0.0.1:5173")
     log_level: str = Field(default="INFO")
     db_echo: bool = Field(default=False)
     postgres_host: str = Field(default="localhost")
@@ -34,6 +35,14 @@ class Settings(BaseSettings):
             f"postgresql+psycopg://{self.postgres_user}:{self.postgres_password}"
             f"@{self.postgres_host}:{self.postgres_port}/{self.postgres_db}"
         )
+
+    @property
+    def cors_allowed_origins_list(self) -> list[str]:
+        return [
+            origin.strip()
+            for origin in self.cors_allowed_origins.split(",")
+            if origin.strip()
+        ]
 
 
 @lru_cache(maxsize=1)
