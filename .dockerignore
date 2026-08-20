@@ -1,0 +1,17 @@
+.DS_Store
+.git
+.gitignore
+.pytest_cache
+.ruff_cache
+.mypy_cache
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.venv
+node_modules
+apps/web/node_modules
+apps/web/dist
+coverage
+htmlcov
+postgres_data

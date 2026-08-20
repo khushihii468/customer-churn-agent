@@ -163,20 +163,55 @@ export function App() {
   return (
     <div className="app-shell">
       <header className="hero">
-        <div>
+        <div className="hero-copy-block">
           <p className="eyebrow">RetailIQ Control Center</p>
-          <h1>Retention pressure, demand signals, and pricing moves in one surface.</h1>
+          <h1>Retention pressure and pricing movement, surfaced clearly.</h1>
           <p className="hero-copy">
             This dashboard is driven by the FastAPI analytics endpoints from Milestone 9 and
             highlights where churn risk and pricing pressure intersect.
           </p>
+          <div className="hero-inline-stats">
+            <div className="hero-inline-stat">
+              <span>Focus customer</span>
+              <strong>#{selectedCustomerId}</strong>
+            </div>
+            <div className="hero-inline-stat">
+              <span>Churn risk</span>
+              <strong>
+                {customerRisk ? formatPercent(customerRisk.churn_probability) : "Loading"}
+              </strong>
+            </div>
+            <div className="hero-inline-stat">
+              <span>Priority</span>
+              <strong>{customerRisk?.risk_level ?? "Loading"}</strong>
+            </div>
+          </div>
         </div>
         <div className="hero-card">
-          <span className="hero-card-label">Selected Customer</span>
-          <strong>#{selectedCustomerId}</strong>
-          <span className={`badge ${riskTone(customerRisk?.risk_level ?? "low")}`}>
-            {customerRisk?.risk_level ?? "loading"}
-          </span>
+          <div className="hero-card-top">
+            <span className="hero-card-label">Selected Customer</span>
+            <span className={`badge ${riskTone(customerRisk?.risk_level ?? "low")}`}>
+              {customerRisk?.risk_level ?? "loading"}
+            </span>
+          </div>
+          <div className="hero-card-main">
+            <strong>#{selectedCustomerId}</strong>
+            <p>
+              {customerRisk
+                ? `${formatPercent(customerRisk.churn_probability)} churn probability`
+                : "Loading customer risk"}
+            </p>
+          </div>
+          <div className="hero-card-grid">
+            <div className="hero-card-metric">
+              <span>Primary driver</span>
+              <strong>{customerRisk?.top_reasons[0]?.label ?? "Loading"}</strong>
+            </div>
+            <div className="hero-card-metric">
+              <span>Recommended move</span>
+              <strong>{customerRisk?.recommended_actions[0] ?? "Loading"}</strong>
+            </div>
+          </div>
         </div>
       </header>
 

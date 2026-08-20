@@ -5,7 +5,7 @@ import json
 from functools import lru_cache
 from pathlib import Path
 
-from retailiq_api.core.config import REPO_ROOT
+from retailiq_api.core.config import get_settings
 
 
 def _read_csv(path: Path) -> list[dict[str, str]]:
@@ -19,14 +19,15 @@ def _read_json(path: Path) -> dict[str, object]:
 
 class AnalyticsService:
     def __init__(self) -> None:
-        self._customer_features_path = REPO_ROOT / "data/processed/features/sample_check/customer_churn_features.csv"
-        self._product_features_path = REPO_ROOT / "data/processed/features/sample_check/product_demand_features.csv"
-        self._pricing_recommendations_path = REPO_ROOT / "ml/inference/pricing_output/pricing_recommendations.csv"
-        self._pricing_summary_path = REPO_ROOT / "ml/inference/pricing_output/pricing_summary.json"
-        self._churn_evaluation_path = REPO_ROOT / "ml/evaluation/churn_model/evaluation_summary.json"
-        self._demand_training_summary_path = REPO_ROOT / "ml/artifacts/demand_model/training_summary.json"
-        self._customer_explanations_path = REPO_ROOT / "ml/explainability/output/customer_churn_explanations.json"
-        self._product_explanations_path = REPO_ROOT / "ml/explainability/output/product_demand_explanations.json"
+        data_root = get_settings().app_data_root_path
+        self._customer_features_path = data_root / "data/processed/features/sample_check/customer_churn_features.csv"
+        self._product_features_path = data_root / "data/processed/features/sample_check/product_demand_features.csv"
+        self._pricing_recommendations_path = data_root / "ml/inference/pricing_output/pricing_recommendations.csv"
+        self._pricing_summary_path = data_root / "ml/inference/pricing_output/pricing_summary.json"
+        self._churn_evaluation_path = data_root / "ml/evaluation/churn_model/evaluation_summary.json"
+        self._demand_training_summary_path = data_root / "ml/artifacts/demand_model/training_summary.json"
+        self._customer_explanations_path = data_root / "ml/explainability/output/customer_churn_explanations.json"
+        self._product_explanations_path = data_root / "ml/explainability/output/product_demand_explanations.json"
 
     def _ensure_exists(self, path: Path) -> None:
         if not path.exists():

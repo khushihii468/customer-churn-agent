@@ -1,6 +1,6 @@
 API_DIR=apps/api
 
-.PHONY: api-install api-run api-test api-lint db-migrate db-seed synthetic-data synthetic-data-test feature-pipeline feature-pipeline-test churn-train churn-train-test churn-eval churn-eval-test demand-train demand-train-test pricing-engine pricing-engine-test shap-explain shap-explain-test ml-test web-build verify-all
+.PHONY: api-install api-run api-test api-lint db-migrate db-seed synthetic-data synthetic-data-test feature-pipeline feature-pipeline-test churn-train churn-train-test churn-eval churn-eval-test demand-train demand-train-test pricing-engine pricing-engine-test shap-explain shap-explain-test ml-test web-build verify-all docker-up docker-down docker-build docker-migrate docker-seed prod-config prod-deploy prod-down prod-build
 
 api-install:
 	cd $(API_DIR) && uv sync --dev
@@ -72,3 +72,30 @@ verify-all:
 	python3 -m unittest discover -s tests -p 'test_*.py'
 	cd $(API_DIR) && uv run pytest
 	cd apps/web && npm run build
+
+docker-build:
+	docker compose build
+
+docker-up:
+	docker compose up --build
+
+docker-down:
+	docker compose down
+
+docker-migrate:
+	docker compose run --rm api alembic -c /app/alembic.ini upgrade head
+
+docker-seed:
+	docker compose exec -T postgres psql -U retailiq_user -d retailiq < sql/seeds/001_reference_data.sql
+
+prod-config:
+	docker compose -f docker-compose.prod.yml config
+
+prod-build:
+	docker compose -f docker-compose.prod.yml build
+
+prod-deploy:
+	./infra/scripts/deploy_prod.sh
+
+prod-down:
+	docker compose -f docker-compose.prod.yml down

@@ -13,6 +13,7 @@ class Settings(BaseSettings):
     project_name: str = Field(default="RetailIQ API")
     environment: str = Field(default="development")
     api_v1_prefix: str = Field(default="/api/v1")
+    app_data_root: str = Field(default=str(REPO_ROOT))
     cors_allowed_origins: str = Field(default="http://localhost:5173,http://127.0.0.1:5173")
     log_level: str = Field(default="INFO")
     db_echo: bool = Field(default=False)
@@ -43,6 +44,10 @@ class Settings(BaseSettings):
             for origin in self.cors_allowed_origins.split(",")
             if origin.strip()
         ]
+
+    @property
+    def app_data_root_path(self) -> Path:
+        return Path(self.app_data_root).resolve()
 
 
 @lru_cache(maxsize=1)

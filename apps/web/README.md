@@ -51,3 +51,13 @@ Use the repo-level verification targets from the repository root:
 make web-build
 make verify-all
 ```
+
+## Docker
+
+This app is also containerized in Milestone 13 and is served through Nginx on `http://localhost:3000` when started with:
+
+```bash
+docker compose up --build
+```
+
+Milestone 14 adds a production container profile that serves the frontend on port `80` and proxies `/api/v1` through Nginx.
