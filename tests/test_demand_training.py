@@ -37,6 +37,7 @@ class DemandTrainingTest(unittest.TestCase):
                 DemandTrainingConfig(
                     input_path=Path(feature_dir) / "product_demand_features.csv",
                     output_dir=Path(artifact_dir),
+                    raw_input_dir=Path(synthetic_dir),
                     random_state=19,
                 )
             )
@@ -51,11 +52,12 @@ class DemandTrainingTest(unittest.TestCase):
             self.assertIn("pipeline", artifact_payload)
 
             summary = json.loads(summary_path.read_text(encoding="utf-8"))
-            self.assertEqual(summary["dataset"]["row_count"], 25)
+            self.assertGreater(summary["dataset"]["row_count"], 25)
             self.assertGreaterEqual(summary["dataset"]["target_max"], summary["dataset"]["target_min"])
             self.assertIn("test_mae", summary["training_metrics"])
             self.assertIn("test_rmse", summary["training_metrics"])
             self.assertIn("test_r2", summary["training_metrics"])
+            self.assertIn("mean_baseline", summary["baselines"])
             self.assertEqual(metadata["artifact_path"], str(artifact_path))
 
 

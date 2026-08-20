@@ -1,571 +1,571 @@
 {
   "1": {
     "product_id": 1,
-    "prediction": 3.755,
+    "prediction": 1.963688,
     "top_factors": [
+      {
+        "feature": "competitor_price_gap_mean_last_7d",
+        "label": "Competitor price gap",
+        "feature_value": -9.29,
+        "shap_value": 1.059292,
+        "direction": "increases_demand",
+        "impact_score": 1.059292
+      },
+      {
+        "feature": "inventory_reserved_share_last_7d",
+        "label": "Reserved share",
+        "feature_value": 0.0658,
+        "shap_value": -0.840937,
+        "direction": "decreases_demand",
+        "impact_score": 0.840937
+      },
+      {
+        "feature": "launch_age_days",
+        "label": "Launch age days",
+        "feature_value": 311.0,
+        "shap_value": -0.4808,
+        "direction": "decreases_demand",
+        "impact_score": 0.4808
+      },
       {
         "feature": "inventory_reserved_mean_last_7d",
         "label": "Reserved inventory",
         "feature_value": 10.5,
-        "shap_value": -1.706966,
-        "direction": "decreases_demand",
-        "impact_score": 1.706966
-      },
-      {
-        "feature": "average_sold_price_last_30d",
-        "label": "Average sold price",
-        "feature_value": 0.0,
-        "shap_value": 0.24448,
+        "shap_value": 0.445579,
         "direction": "increases_demand",
-        "impact_score": 0.24448
-      },
-      {
-        "feature": "inventory_on_hand_mean_last_7d",
-        "label": "Inventory on hand",
-        "feature_value": 159.5,
-        "shap_value": 0.187216,
-        "direction": "increases_demand",
-        "impact_score": 0.187216
-      },
-      {
-        "feature": "category_id",
-        "label": "Category",
-        "feature_value": 1.0,
-        "shap_value": -0.153668,
-        "direction": "decreases_demand",
-        "impact_score": 0.153668
+        "impact_score": 0.445579
       }
     ]
   },
   "2": {
     "product_id": 2,
-    "prediction": 5.175,
+    "prediction": 2.279457,
     "top_factors": [
       {
-        "feature": "inventory_reserved_mean_last_7d",
-        "label": "Reserved inventory",
-        "feature_value": 6.5,
-        "shap_value": 0.829229,
+        "feature": "launch_age_days",
+        "label": "Launch age days",
+        "feature_value": 134.0,
+        "shap_value": 1.022422,
         "direction": "increases_demand",
-        "impact_score": 0.829229
+        "impact_score": 1.022422
+      },
+      {
+        "feature": "competitor_price_gap_mean_last_7d",
+        "label": "Competitor price gap",
+        "feature_value": 0.39,
+        "shap_value": -0.712765,
+        "direction": "decreases_demand",
+        "impact_score": 0.712765
       },
       {
         "feature": "inventory_on_hand_mean_last_7d",
         "label": "Inventory on hand",
         "feature_value": 62.0,
-        "shap_value": -0.338608,
-        "direction": "decreases_demand",
-        "impact_score": 0.338608
+        "shap_value": 0.580728,
+        "direction": "increases_demand",
+        "impact_score": 0.580728
       },
       {
-        "feature": "average_discount_pct_last_30d",
-        "label": "Average discount percent",
-        "feature_value": 12.5163,
-        "shap_value": -0.261239,
-        "direction": "decreases_demand",
-        "impact_score": 0.261239
-      },
-      {
-        "feature": "category_id",
-        "label": "Category",
-        "feature_value": 1.0,
-        "shap_value": -0.221103,
-        "direction": "decreases_demand",
-        "impact_score": 0.221103
+        "feature": "inventory_reserved_mean_last_7d",
+        "label": "Reserved inventory",
+        "feature_value": 6.5,
+        "shap_value": 0.328688,
+        "direction": "increases_demand",
+        "impact_score": 0.328688
       }
     ]
   },
   "3": {
     "product_id": 3,
-    "prediction": 2.475,
+    "prediction": 1.197334,
     "top_factors": [
       {
-        "feature": "inventory_reserved_mean_last_7d",
-        "label": "Reserved inventory",
-        "feature_value": 10.0,
-        "shap_value": -1.947016,
-        "direction": "decreases_demand",
-        "impact_score": 1.947016
-      },
-      {
-        "feature": "average_sold_price_last_30d",
-        "label": "Average sold price",
-        "feature_value": 210.3075,
-        "shap_value": -0.42569,
-        "direction": "decreases_demand",
-        "impact_score": 0.42569
-      },
-      {
-        "feature": "inventory_on_hand_mean_last_7d",
-        "label": "Inventory on hand",
-        "feature_value": 159.0,
-        "shap_value": 0.176064,
+        "feature": "competitor_price_gap_mean_last_7d",
+        "label": "Competitor price gap",
+        "feature_value": -5.53,
+        "shap_value": 1.217315,
         "direction": "increases_demand",
-        "impact_score": 0.176064
+        "impact_score": 1.217315
       },
       {
-        "feature": "category_id",
-        "label": "Category",
-        "feature_value": 1.0,
-        "shap_value": -0.169636,
+        "feature": "inventory_reserved_share_last_7d",
+        "label": "Reserved share",
+        "feature_value": 0.0629,
+        "shap_value": -0.854337,
         "direction": "decreases_demand",
-        "impact_score": 0.169636
+        "impact_score": 0.854337
+      },
+      {
+        "feature": "launch_age_days",
+        "label": "Launch age days",
+        "feature_value": 119.0,
+        "shap_value": -0.588905,
+        "direction": "decreases_demand",
+        "impact_score": 0.588905
+      },
+      {
+        "feature": "competitor_price_gap_latest",
+        "label": "Competitor price gap latest",
+        "feature_value": -6.37,
+        "shap_value": -0.359465,
+        "direction": "decreases_demand",
+        "impact_score": 0.359465
       }
     ]
   },
   "4": {
     "product_id": 4,
-    "prediction": 7.245,
+    "prediction": 5.030373,
     "top_factors": [
       {
-        "feature": "inventory_reserved_mean_last_7d",
-        "label": "Reserved inventory",
-        "feature_value": 6.5,
-        "shap_value": 1.189286,
+        "feature": "competitor_price_gap_mean_last_7d",
+        "label": "Competitor price gap",
+        "feature_value": -10.675,
+        "shap_value": 2.084274,
         "direction": "increases_demand",
-        "impact_score": 1.189286
+        "impact_score": 2.084274
+      },
+      {
+        "feature": "inventory_reserved_share_last_7d",
+        "label": "Reserved share",
+        "feature_value": 0.0426,
+        "shap_value": 1.034703,
+        "direction": "increases_demand",
+        "impact_score": 1.034703
       },
       {
         "feature": "inventory_on_hand_mean_last_7d",
         "label": "Inventory on hand",
         "feature_value": 152.5,
-        "shap_value": 0.23393,
+        "shap_value": 0.290057,
         "direction": "increases_demand",
-        "impact_score": 0.23393
-      },
-      {
-        "feature": "average_discount_pct_last_30d",
-        "label": "Average discount percent",
-        "feature_value": 7.0646,
-        "shap_value": 0.191614,
-        "direction": "increases_demand",
-        "impact_score": 0.191614
+        "impact_score": 0.290057
       },
       {
         "feature": "launch_age_days",
         "label": "Launch age days",
         "feature_value": 125.0,
-        "shap_value": 0.153406,
+        "shap_value": 0.274886,
         "direction": "increases_demand",
-        "impact_score": 0.153406
+        "impact_score": 0.274886
       }
     ]
   },
   "5": {
     "product_id": 5,
-    "prediction": 7.17,
+    "prediction": 3.417131,
     "top_factors": [
       {
-        "feature": "inventory_reserved_mean_last_7d",
-        "label": "Reserved inventory",
-        "feature_value": 5.5,
-        "shap_value": 1.763258,
+        "feature": "competitor_price_gap_mean_last_7d",
+        "label": "Competitor price gap",
+        "feature_value": -4.6083,
+        "shap_value": 2.101564,
         "direction": "increases_demand",
-        "impact_score": 1.763258
+        "impact_score": 2.101564
       },
       {
-        "feature": "inventory_on_hand_mean_last_7d",
-        "label": "Inventory on hand",
-        "feature_value": 111.0,
-        "shap_value": 0.17189,
+        "feature": "inventory_reserved_share_last_7d",
+        "label": "Reserved share",
+        "feature_value": 0.0495,
+        "shap_value": 1.62682,
         "direction": "increases_demand",
-        "impact_score": 0.17189
-      },
-      {
-        "feature": "average_sold_price_last_30d",
-        "label": "Average sold price",
-        "feature_value": 75.21,
-        "shap_value": 0.145714,
-        "direction": "increases_demand",
-        "impact_score": 0.145714
+        "impact_score": 1.62682
       },
       {
         "feature": "launch_age_days",
         "label": "Launch age days",
         "feature_value": 57.0,
-        "shap_value": 0.112243,
+        "shap_value": -1.367179,
+        "direction": "decreases_demand",
+        "impact_score": 1.367179
+      },
+      {
+        "feature": "category_id",
+        "label": "Category",
+        "feature_value": 2.0,
+        "shap_value": 0.146586,
         "direction": "increases_demand",
-        "impact_score": 0.112243
+        "impact_score": 0.146586
       }
     ]
   },
   "6": {
     "product_id": 6,
-    "prediction": 3.48,
+    "prediction": 2.73824,
     "top_factors": [
       {
-        "feature": "inventory_reserved_mean_last_7d",
-        "label": "Reserved inventory",
-        "feature_value": 13.0,
-        "shap_value": -1.652409,
-        "direction": "decreases_demand",
-        "impact_score": 1.652409
-      },
-      {
-        "feature": "average_sold_price_last_30d",
-        "label": "Average sold price",
-        "feature_value": 0.0,
-        "shap_value": 0.231897,
+        "feature": "competitor_price_gap_mean_last_7d",
+        "label": "Competitor price gap",
+        "feature_value": -11.685,
+        "shap_value": 1.744934,
         "direction": "increases_demand",
-        "impact_score": 0.231897
+        "impact_score": 1.744934
       },
       {
-        "feature": "inventory_on_hand_mean_last_7d",
-        "label": "Inventory on hand",
-        "feature_value": 96.5,
-        "shap_value": -0.109645,
+        "feature": "inventory_reserved_share_last_7d",
+        "label": "Reserved share",
+        "feature_value": 0.1347,
+        "shap_value": -0.702652,
         "direction": "decreases_demand",
-        "impact_score": 0.109645
+        "impact_score": 0.702652
       },
       {
-        "feature": "average_discount_pct_last_30d",
-        "label": "Average discount percent",
-        "feature_value": 0.0,
-        "shap_value": 0.079394,
+        "feature": "category_id",
+        "label": "Category",
+        "feature_value": 2.0,
+        "shap_value": 0.409466,
         "direction": "increases_demand",
-        "impact_score": 0.079394
+        "impact_score": 0.409466
+      },
+      {
+        "feature": "competitor_price_gap_latest",
+        "label": "Competitor price gap latest",
+        "feature_value": -27.38,
+        "shap_value": 0.197235,
+        "direction": "increases_demand",
+        "impact_score": 0.197235
       }
     ]
   },
   "7": {
     "product_id": 7,
-    "prediction": 4.0,
+    "prediction": 1.769631,
     "top_factors": [
       {
-        "feature": "inventory_reserved_mean_last_7d",
-        "label": "Reserved inventory",
-        "feature_value": 7.5,
-        "shap_value": -0.932607,
+        "feature": "competitor_price_gap_mean_last_7d",
+        "label": "Competitor price gap",
+        "feature_value": -0.0433,
+        "shap_value": -0.607943,
         "direction": "decreases_demand",
-        "impact_score": 0.932607
+        "impact_score": 0.607943
       },
       {
         "feature": "inventory_on_hand_mean_last_7d",
         "label": "Inventory on hand",
         "feature_value": 59.0,
-        "shap_value": -0.312434,
-        "direction": "decreases_demand",
-        "impact_score": 0.312434
+        "shap_value": 0.482506,
+        "direction": "increases_demand",
+        "impact_score": 0.482506
       },
       {
-        "feature": "average_sold_price_last_30d",
-        "label": "Average sold price",
-        "feature_value": 133.595,
-        "shap_value": 0.232607,
+        "feature": "inventory_reserved_mean_last_7d",
+        "label": "Reserved inventory",
+        "feature_value": 7.5,
+        "shap_value": 0.389938,
         "direction": "increases_demand",
-        "impact_score": 0.232607
+        "impact_score": 0.389938
       },
       {
-        "feature": "average_discount_pct_last_30d",
-        "label": "Average discount percent",
-        "feature_value": 7.6681,
-        "shap_value": 0.04973,
+        "feature": "competitor_price_gap_latest",
+        "label": "Competitor price gap latest",
+        "feature_value": 10.43,
+        "shap_value": 0.351339,
         "direction": "increases_demand",
-        "impact_score": 0.04973
+        "impact_score": 0.351339
       }
     ]
   },
   "8": {
     "product_id": 8,
-    "prediction": 2.38,
+    "prediction": 1.010404,
     "top_factors": [
+      {
+        "feature": "competitor_price_gap_mean_last_7d",
+        "label": "Competitor price gap",
+        "feature_value": -13.945,
+        "shap_value": 1.063814,
+        "direction": "increases_demand",
+        "impact_score": 1.063814
+      },
+      {
+        "feature": "launch_age_days",
+        "label": "Launch age days",
+        "feature_value": 193.0,
+        "shap_value": -0.954239,
+        "direction": "decreases_demand",
+        "impact_score": 0.954239
+      },
+      {
+        "feature": "inventory_reserved_share_last_7d",
+        "label": "Reserved share",
+        "feature_value": 0.25,
+        "shap_value": -0.40494,
+        "direction": "decreases_demand",
+        "impact_score": 0.40494
+      },
       {
         "feature": "inventory_reserved_mean_last_7d",
         "label": "Reserved inventory",
         "feature_value": 11.5,
-        "shap_value": -1.717062,
-        "direction": "decreases_demand",
-        "impact_score": 1.717062
-      },
-      {
-        "feature": "average_sold_price_last_30d",
-        "label": "Average sold price",
-        "feature_value": 227.605,
-        "shap_value": -0.344544,
-        "direction": "decreases_demand",
-        "impact_score": 0.344544
-      },
-      {
-        "feature": "inventory_on_hand_mean_last_7d",
-        "label": "Inventory on hand",
-        "feature_value": 46.0,
-        "shap_value": -0.308312,
-        "direction": "decreases_demand",
-        "impact_score": 0.308312
-      },
-      {
-        "feature": "average_discount_pct_last_30d",
-        "label": "Average discount percent",
-        "feature_value": 13.2768,
-        "shap_value": -0.138151,
-        "direction": "decreases_demand",
-        "impact_score": 0.138151
+        "shap_value": 0.21898,
+        "direction": "increases_demand",
+        "impact_score": 0.21898
       }
     ]
   },
   "9": {
     "product_id": 9,
-    "prediction": 3.63,
+    "prediction": 1.44556,
     "top_factors": [
       {
-        "feature": "inventory_reserved_mean_last_7d",
-        "label": "Reserved inventory",
-        "feature_value": 14.0,
-        "shap_value": -1.62957,
-        "direction": "decreases_demand",
-        "impact_score": 1.62957
+        "feature": "competitor_price_gap_mean_last_7d",
+        "label": "Competitor price gap",
+        "feature_value": -11.5517,
+        "shap_value": 0.966462,
+        "direction": "increases_demand",
+        "impact_score": 0.966462
       },
       {
-        "feature": "inventory_on_hand_mean_last_7d",
-        "label": "Inventory on hand",
-        "feature_value": 199.0,
-        "shap_value": 0.195621,
-        "direction": "increases_demand",
-        "impact_score": 0.195621
+        "feature": "inventory_reserved_share_last_7d",
+        "label": "Reserved share",
+        "feature_value": 0.0704,
+        "shap_value": -0.920878,
+        "direction": "decreases_demand",
+        "impact_score": 0.920878
       },
       {
         "feature": "launch_age_days",
         "label": "Launch age days",
         "feature_value": 189.0,
-        "shap_value": 0.05203,
-        "direction": "increases_demand",
-        "impact_score": 0.05203
+        "shap_value": -0.84234,
+        "direction": "decreases_demand",
+        "impact_score": 0.84234
       },
       {
-        "feature": "units_sold_last_30d",
-        "label": "Units sold last 30d",
-        "feature_value": 5.0,
-        "shap_value": 0.037242,
+        "feature": "inventory_on_hand_mean_last_7d",
+        "label": "Inventory on hand",
+        "feature_value": 199.0,
+        "shap_value": 0.575843,
         "direction": "increases_demand",
-        "impact_score": 0.037242
+        "impact_score": 0.575843
       }
     ]
   },
   "10": {
     "product_id": 10,
-    "prediction": 3.94,
+    "prediction": 4.289527,
     "top_factors": [
       {
-        "feature": "inventory_reserved_mean_last_7d",
-        "label": "Reserved inventory",
-        "feature_value": 9.5,
-        "shap_value": -1.652997,
-        "direction": "decreases_demand",
-        "impact_score": 1.652997
+        "feature": "competitor_price_gap_mean_last_7d",
+        "label": "Competitor price gap",
+        "feature_value": -4.0667,
+        "shap_value": 1.895905,
+        "direction": "increases_demand",
+        "impact_score": 1.895905
       },
       {
-        "feature": "average_sold_price_last_30d",
-        "label": "Average sold price",
-        "feature_value": 73.4967,
-        "shap_value": 0.243151,
+        "feature": "launch_age_days",
+        "label": "Launch age days",
+        "feature_value": 134.0,
+        "shap_value": 1.161184,
         "direction": "increases_demand",
-        "impact_score": 0.243151
+        "impact_score": 1.161184
       },
       {
         "feature": "inventory_on_hand_mean_last_7d",
         "label": "Inventory on hand",
         "feature_value": 156.0,
-        "shap_value": 0.191563,
+        "shap_value": 0.559261,
         "direction": "increases_demand",
-        "impact_score": 0.191563
+        "impact_score": 0.559261
       },
       {
-        "feature": "category_id",
-        "label": "Category",
-        "feature_value": 4.0,
-        "shap_value": 0.131814,
-        "direction": "increases_demand",
-        "impact_score": 0.131814
+        "feature": "inventory_reserved_share_last_7d",
+        "label": "Reserved share",
+        "feature_value": 0.0609,
+        "shap_value": -0.353283,
+        "direction": "decreases_demand",
+        "impact_score": 0.353283
       }
     ]
   },
   "11": {
     "product_id": 11,
-    "prediction": 7.41,
+    "prediction": 5.497156,
     "top_factors": [
       {
-        "feature": "inventory_reserved_mean_last_7d",
-        "label": "Reserved inventory",
-        "feature_value": 6.0,
-        "shap_value": 1.746416,
+        "feature": "competitor_price_gap_mean_last_7d",
+        "label": "Competitor price gap",
+        "feature_value": -3.225,
+        "shap_value": 2.155795,
         "direction": "increases_demand",
-        "impact_score": 1.746416
+        "impact_score": 2.155795
+      },
+      {
+        "feature": "inventory_reserved_share_last_7d",
+        "label": "Reserved share",
+        "feature_value": 0.0308,
+        "shap_value": 1.592879,
+        "direction": "increases_demand",
+        "impact_score": 1.592879
       },
       {
         "feature": "inventory_on_hand_mean_last_7d",
         "label": "Inventory on hand",
         "feature_value": 195.0,
-        "shap_value": 0.193309,
+        "shap_value": 0.637395,
         "direction": "increases_demand",
-        "impact_score": 0.193309
+        "impact_score": 0.637395
       },
       {
         "feature": "category_id",
         "label": "Category",
         "feature_value": 4.0,
-        "shap_value": 0.170652,
-        "direction": "increases_demand",
-        "impact_score": 0.170652
-      },
-      {
-        "feature": "average_discount_pct_last_30d",
-        "label": "Average discount percent",
-        "feature_value": 0.0,
-        "shap_value": 0.15217,
-        "direction": "increases_demand",
-        "impact_score": 0.15217
+        "shap_value": -0.176996,
+        "direction": "decreases_demand",
+        "impact_score": 0.176996
       }
     ]
   },
   "12": {
     "product_id": 12,
-    "prediction": 6.48,
+    "prediction": 7.28928,
     "top_factors": [
       {
-        "feature": "inventory_reserved_mean_last_7d",
-        "label": "Reserved inventory",
-        "feature_value": 5.0,
-        "shap_value": 1.685018,
+        "feature": "competitor_price_gap_mean_last_7d",
+        "label": "Competitor price gap",
+        "feature_value": -9.5967,
+        "shap_value": 3.139456,
         "direction": "increases_demand",
-        "impact_score": 1.685018
-      },
-      {
-        "feature": "inventory_on_hand_mean_last_7d",
-        "label": "Inventory on hand",
-        "feature_value": 67.0,
-        "shap_value": -0.32197,
-        "direction": "decreases_demand",
-        "impact_score": 0.32197
-      },
-      {
-        "feature": "category_id",
-        "label": "Category",
-        "feature_value": 4.0,
-        "shap_value": 0.167987,
-        "direction": "increases_demand",
-        "impact_score": 0.167987
+        "impact_score": 3.139456
       },
       {
         "feature": "launch_age_days",
         "label": "Launch age days",
         "feature_value": 500.0,
-        "shap_value": -0.143047,
+        "shap_value": 2.923904,
+        "direction": "increases_demand",
+        "impact_score": 2.923904
+      },
+      {
+        "feature": "inventory_reserved_share_last_7d",
+        "label": "Reserved share",
+        "feature_value": 0.0746,
+        "shap_value": -0.288975,
         "direction": "decreases_demand",
-        "impact_score": 0.143047
+        "impact_score": 0.288975
+      },
+      {
+        "feature": "inventory_on_hand_mean_last_7d",
+        "label": "Inventory on hand",
+        "feature_value": 67.0,
+        "shap_value": 0.277301,
+        "direction": "increases_demand",
+        "impact_score": 0.277301
       }
     ]
   },
   "13": {
     "product_id": 13,
-    "prediction": 6.405,
+    "prediction": 8.588996,
     "top_factors": [
       {
-        "feature": "inventory_reserved_mean_last_7d",
-        "label": "Reserved inventory",
-        "feature_value": 4.0,
-        "shap_value": 1.501945,
+        "feature": "competitor_price_gap_mean_last_7d",
+        "label": "Competitor price gap",
+        "feature_value": -11.2483,
+        "shap_value": 2.976057,
         "direction": "increases_demand",
-        "impact_score": 1.501945
+        "impact_score": 2.976057
+      },
+      {
+        "feature": "inventory_reserved_share_last_7d",
+        "label": "Reserved share",
+        "feature_value": 0.0301,
+        "shap_value": 2.623889,
+        "direction": "increases_demand",
+        "impact_score": 2.623889
       },
       {
         "feature": "launch_age_days",
         "label": "Launch age days",
         "feature_value": 417.0,
-        "shap_value": -0.153789,
-        "direction": "decreases_demand",
-        "impact_score": 0.153789
+        "shap_value": 1.751903,
+        "direction": "increases_demand",
+        "impact_score": 1.751903
       },
       {
-        "feature": "inventory_on_hand_mean_last_7d",
-        "label": "Inventory on hand",
-        "feature_value": 133.0,
-        "shap_value": 0.115952,
+        "feature": "inventory_reserved_mean_last_7d",
+        "label": "Reserved inventory",
+        "feature_value": 4.0,
+        "shap_value": 0.240636,
         "direction": "increases_demand",
-        "impact_score": 0.115952
-      },
-      {
-        "feature": "average_sold_price_last_30d",
-        "label": "Average sold price",
-        "feature_value": 164.4275,
-        "shap_value": 0.101339,
-        "direction": "increases_demand",
-        "impact_score": 0.101339
+        "impact_score": 0.240636
       }
     ]
   },
   "14": {
     "product_id": 14,
-    "prediction": 7.14,
+    "prediction": 1.166792,
     "top_factors": [
+      {
+        "feature": "competitor_price_gap_mean_last_7d",
+        "label": "Competitor price gap",
+        "feature_value": -0.9067,
+        "shap_value": -1.514653,
+        "direction": "decreases_demand",
+        "impact_score": 1.514653
+      },
+      {
+        "feature": "inventory_reserved_share_last_7d",
+        "label": "Reserved share",
+        "feature_value": 0.0367,
+        "shap_value": 0.772217,
+        "direction": "increases_demand",
+        "impact_score": 0.772217
+      },
       {
         "feature": "inventory_reserved_mean_last_7d",
         "label": "Reserved inventory",
         "feature_value": 6.0,
-        "shap_value": 1.668211,
+        "shap_value": 0.584596,
         "direction": "increases_demand",
-        "impact_score": 1.668211
+        "impact_score": 0.584596
       },
       {
         "feature": "inventory_on_hand_mean_last_7d",
         "label": "Inventory on hand",
         "feature_value": 163.5,
-        "shap_value": 0.183493,
+        "shap_value": 0.412036,
         "direction": "increases_demand",
-        "impact_score": 0.183493
-      },
-      {
-        "feature": "average_discount_pct_last_30d",
-        "label": "Average discount percent",
-        "feature_value": 1.8182,
-        "shap_value": 0.150123,
-        "direction": "increases_demand",
-        "impact_score": 0.150123
-      },
-      {
-        "feature": "average_sold_price_last_30d",
-        "label": "Average sold price",
-        "feature_value": 41.04,
-        "shap_value": 0.12749,
-        "direction": "increases_demand",
-        "impact_score": 0.12749
+        "impact_score": 0.412036
       }
     ]
   },
   "15": {
     "product_id": 15,
-    "prediction": 6.94,
+    "prediction": 8.090709,
     "top_factors": [
       {
-        "feature": "inventory_reserved_mean_last_7d",
-        "label": "Reserved inventory",
-        "feature_value": 4.5,
-        "shap_value": 1.607737,
+        "feature": "competitor_price_gap_mean_last_7d",
+        "label": "Competitor price gap",
+        "feature_value": -3.2817,
+        "shap_value": 3.198022,
         "direction": "increases_demand",
-        "impact_score": 1.607737
+        "impact_score": 3.198022
       },
       {
-        "feature": "inventory_on_hand_mean_last_7d",
-        "label": "Inventory on hand",
-        "feature_value": 113.5,
-        "shap_value": 0.133778,
+        "feature": "inventory_reserved_share_last_7d",
+        "label": "Reserved share",
+        "feature_value": 0.0396,
+        "shap_value": 2.176564,
         "direction": "increases_demand",
-        "impact_score": 0.133778
-      },
-      {
-        "feature": "average_discount_pct_last_30d",
-        "label": "Average discount percent",
-        "feature_value": 4.9661,
-        "shap_value": 0.133192,
-        "direction": "increases_demand",
-        "impact_score": 0.133192
+        "impact_score": 2.176564
       },
       {
         "feature": "launch_age_days",
         "label": "Launch age days",
         "feature_value": 621.0,
-        "shap_value": -0.112204,
+        "shap_value": 1.651253,
+        "direction": "increases_demand",
+        "impact_score": 1.651253
+      },
+      {
+        "feature": "units_sold_last_30d",
+        "label": "Units sold last 30d",
+        "feature_value": 3.0,
+        "shap_value": -0.14867,
         "direction": "decreases_demand",
-        "impact_score": 0.112204
+        "impact_score": 0.14867
       }
     ]
   }

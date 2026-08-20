@@ -46,12 +46,14 @@ class EndToEndPipelineTest(unittest.TestCase):
                 ChurnTrainingConfig(
                     input_path=Path(feature_dir) / "customer_churn_features.csv",
                     output_dir=Path(churn_dir),
+                    raw_input_dir=Path(synthetic_dir),
                 )
             )
             train_demand_model(
                 DemandTrainingConfig(
                     input_path=Path(feature_dir) / "product_demand_features.csv",
                     output_dir=Path(demand_dir),
+                    raw_input_dir=Path(synthetic_dir),
                 )
             )
             evaluate_churn_model(
@@ -59,6 +61,7 @@ class EndToEndPipelineTest(unittest.TestCase):
                     model_path=Path(churn_dir) / "churn_model.joblib",
                     input_path=Path(feature_dir) / "customer_churn_features.csv",
                     output_dir=Path(evaluation_dir),
+                    raw_input_dir=Path(synthetic_dir),
                 )
             )
             pricing_summary = generate_pricing_recommendations(

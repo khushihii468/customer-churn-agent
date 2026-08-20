@@ -42,12 +42,14 @@ class PricingEngineTest(unittest.TestCase):
                 ChurnTrainingConfig(
                     input_path=Path(feature_dir) / "customer_churn_features.csv",
                     output_dir=Path(churn_artifact_dir),
+                    raw_input_dir=Path(synthetic_dir),
                 )
             )
             train_demand_model(
                 DemandTrainingConfig(
                     input_path=Path(feature_dir) / "product_demand_features.csv",
                     output_dir=Path(demand_artifact_dir),
+                    raw_input_dir=Path(synthetic_dir),
                 )
             )
 

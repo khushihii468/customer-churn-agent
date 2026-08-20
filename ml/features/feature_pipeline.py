@@ -80,6 +80,9 @@ def build_feature_tables(config: FeaturePipelineConfig) -> dict[str, int]:
     observation_start = anchor_ts - timedelta(days=config.observation_window_days)
     churn_cutoff = anchor_ts - timedelta(days=config.churn_prediction_window_days)
     future_demand_start = anchor_ts - timedelta(days=config.demand_prediction_window_days)
+    last_7d_start = churn_cutoff - timedelta(days=7)
+    last_14d_start = future_demand_start - timedelta(days=14)
+    demand_last_7d_start = future_demand_start - timedelta(days=7)
 
     orders_by_id = {row["order_id"]: row for row in orders}
     order_items_by_order: dict[str, list[dict[str, str]]] = defaultdict(list)
@@ -117,14 +120,25 @@ def build_feature_tables(config: FeaturePipelineConfig) -> dict[str, int]:
         observation_orders = [
             row for row in customer_orders if observation_start <= _parse_ts(row["order_ts"]) < churn_cutoff
         ]
+        last_7d_orders = [
+            row for row in customer_orders if last_7d_start <= _parse_ts(row["order_ts"]) < churn_cutoff
+        ]
         future_orders = [row for row in customer_orders if _parse_ts(row["order_ts"]) >= churn_cutoff]
         observation_sessions = [
             row
             for row in customer_sessions
             if observation_start <= _parse_ts(row["session_start"]) < churn_cutoff
         ]
+        last_7d_sessions = [
+            row
+            for row in customer_sessions
+            if last_7d_start <= _parse_ts(row["session_start"]) < churn_cutoff
+        ]
         observation_events = [
             row for row in customer_events if observation_start <= _parse_ts(row["event_ts"]) < churn_cutoff
+        ]
+        last_7d_events = [
+            row for row in customer_events if last_7d_start <= _parse_ts(row["event_ts"]) < churn_cutoff
         ]
 
         order_item_rows = [
@@ -168,6 +182,18 @@ def build_feature_tables(config: FeaturePipelineConfig) -> dict[str, int]:
             max(add_to_cart_events - checkout_events, 0),
             add_to_cart_events,
         )
+        active_days_last_30d = len(
+            {
+                _parse_ts(row["event_ts"]).date().isoformat()
+                for row in observation_events
+            }
+        )
+        orders_per_session = _safe_divide(len(observation_orders), len(observation_sessions))
+        revenue_per_session = _safe_divide(
+            _float_sum(observation_orders, "net_amount"),
+            len(observation_sessions),
+        )
+        events_per_session = _safe_divide(len(observation_events), len(observation_sessions))
 
         customer_feature_rows.append(
             {
@@ -176,9 +202,13 @@ def build_feature_tables(config: FeaturePipelineConfig) -> dict[str, int]:
                 "tenure_days": (anchor_ts - _parse_ts(customer["created_at"])).days,
                 "inactivity_days": (anchor_ts - last_activity_ts).days,
                 "orders_last_30d": len(observation_orders),
+                "orders_last_7d": len(last_7d_orders),
                 "sessions_last_30d": len(observation_sessions),
+                "sessions_last_7d": len(last_7d_sessions),
                 "events_last_30d": len(observation_events),
+                "events_last_7d": len(last_7d_events),
                 "net_revenue_last_30d": _money(_float_sum(observation_orders, "net_amount")),
+                "net_revenue_last_7d": _money(_float_sum(last_7d_orders, "net_amount")),
                 "discount_amount_last_30d": _money(_float_sum(observation_orders, "discount_amount")),
                 "average_order_value_last_30d": _money(average_order_value),
                 "average_items_per_order_last_30d": _money(average_items_per_order),
@@ -186,6 +216,10 @@ def build_feature_tables(config: FeaturePipelineConfig) -> dict[str, int]:
                 "cart_abandonment_rate_last_30d": _money(cart_abandonment_rate),
                 "coupon_engagement_rate_last_30d": _money(_safe_divide(coupon_events, len(observation_events))),
                 "discount_dependency_ratio_last_30d": _money(discount_ratio),
+                "orders_per_session_last_30d": _money(orders_per_session),
+                "revenue_per_session_last_30d": _money(revenue_per_session),
+                "events_per_session_last_30d": _money(events_per_session),
+                "active_days_last_30d": active_days_last_30d,
                 "future_orders_next_14d": len(future_orders),
                 "churn_label": 1 if len(future_orders) == 0 else 0,
             }
@@ -205,6 +239,16 @@ def build_feature_tables(config: FeaturePipelineConfig) -> dict[str, int]:
     for product in products:
         product_id = product["product_id"]
         observation_items = demand_rows_by_product[product_id]
+        last_14d_items = [
+            row
+            for row in observation_items
+            if _parse_ts(orders_by_id[row["order_id"]]["order_ts"]) >= last_14d_start
+        ]
+        last_7d_items = [
+            row
+            for row in observation_items
+            if _parse_ts(orders_by_id[row["order_id"]]["order_ts"]) >= demand_last_7d_start
+        ]
         future_items = future_rows_by_product[product_id]
         recent_competitor_rows = [
             row
@@ -226,6 +270,18 @@ def build_feature_tables(config: FeaturePipelineConfig) -> dict[str, int]:
         competitor_deltas = [
             float(row["competitor_price"]) - float(product["base_price"]) for row in recent_competitor_rows
         ]
+        latest_competitor_row = max(
+            recent_competitor_rows,
+            key=lambda row: row["capture_ts"],
+            default=None,
+        )
+        latest_inventory_row = max(
+            recent_inventory_rows,
+            key=lambda row: row["snapshot_ts"],
+            default=None,
+        )
+        inventory_on_hand_latest = int(latest_inventory_row["on_hand_qty"]) if latest_inventory_row else 0
+        inventory_reserved_latest = int(latest_inventory_row["reserved_qty"]) if latest_inventory_row else 0
 
         product_feature_rows.append(
             {
@@ -234,8 +290,12 @@ def build_feature_tables(config: FeaturePipelineConfig) -> dict[str, int]:
                 "snapshot_ts": future_demand_start.isoformat(),
                 "launch_age_days": (anchor_ts.date() - _parse_date(product["launch_date"])).days,
                 "units_sold_last_30d": _int_sum(observation_items, "quantity"),
+                "units_sold_last_14d": _int_sum(last_14d_items, "quantity"),
+                "units_sold_last_7d": _int_sum(last_7d_items, "quantity"),
                 "orders_with_product_last_30d": len(observation_items),
+                "orders_with_product_last_7d": len(last_7d_items),
                 "revenue_last_30d": _money(sum(float(row["sold_price"]) * int(row["quantity"]) for row in observation_items)),
+                "revenue_last_7d": _money(sum(float(row["sold_price"]) * int(row["quantity"]) for row in last_7d_items)),
                 "average_sold_price_last_30d": _money(mean(sold_prices) if sold_prices else 0.0),
                 "average_discount_pct_last_30d": _money(
                     mean(
@@ -253,7 +313,28 @@ def build_feature_tables(config: FeaturePipelineConfig) -> dict[str, int]:
                 ),
                 "inventory_on_hand_mean_last_7d": _money(mean(recent_inventory_qty) if recent_inventory_qty else 0.0),
                 "inventory_reserved_mean_last_7d": _money(mean(recent_reserved_qty) if recent_reserved_qty else 0.0),
+                "inventory_on_hand_latest": inventory_on_hand_latest,
+                "inventory_reserved_latest": inventory_reserved_latest,
+                "inventory_reserved_share_last_7d": _money(
+                    _safe_divide(
+                        mean(recent_reserved_qty) if recent_reserved_qty else 0.0,
+                        mean(recent_inventory_qty) if recent_inventory_qty else 0.0,
+                    )
+                ),
+                "stock_to_sales_ratio_last_30d": _money(
+                    _safe_divide(
+                        mean(recent_inventory_qty) if recent_inventory_qty else 0.0,
+                        _int_sum(observation_items, "quantity"),
+                    )
+                ),
                 "competitor_price_gap_mean_last_7d": _money(mean(competitor_deltas) if competitor_deltas else 0.0),
+                "competitor_price_gap_latest": _money(
+                    float(latest_competitor_row["competitor_price"]) - float(product["base_price"])
+                    if latest_competitor_row
+                    else 0.0
+                ),
+                "base_price": _money(float(product["base_price"])),
+                "average_daily_units_last_30d": _money(_safe_divide(_int_sum(observation_items, "quantity"), 30)),
                 "future_units_next_7d": future_units,
             }
         )

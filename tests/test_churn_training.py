@@ -37,7 +37,7 @@ class ChurnTrainingTest(unittest.TestCase):
                 ChurnTrainingConfig(
                     input_path=Path(feature_dir) / "customer_churn_features.csv",
                     output_dir=Path(artifact_dir),
-                    test_size=0.25,
+                    raw_input_dir=Path(synthetic_dir),
                     random_state=13,
                 )
             )
@@ -55,9 +55,9 @@ class ChurnTrainingTest(unittest.TestCase):
             self.assertEqual(summary["dataset"]["row_count"], 80)
             self.assertIn("0", summary["dataset"]["label_distribution"])
             self.assertIn("1", summary["dataset"]["label_distribution"])
-            self.assertGreaterEqual(summary["training_metrics"]["train_accuracy"], 0.0)
-            self.assertGreaterEqual(summary["training_metrics"]["test_accuracy"], 0.0)
-            self.assertLessEqual(summary["training_metrics"]["test_accuracy"], 1.0)
+            self.assertIn("selected_model", summary["model_selection"])
+            self.assertGreaterEqual(summary["holdout_metrics"]["accuracy"], 0.0)
+            self.assertLessEqual(summary["holdout_metrics"]["accuracy"], 1.0)
             self.assertEqual(metadata["artifact_path"], str(artifact_path))
 
 

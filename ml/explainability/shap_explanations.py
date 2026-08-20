@@ -21,9 +21,13 @@ CHURN_LABELS = {
     "tenure_days": "Customer tenure",
     "inactivity_days": "Inactivity days",
     "orders_last_30d": "Recent order count",
+    "orders_last_7d": "Orders last 7d",
     "sessions_last_30d": "Recent session count",
+    "sessions_last_7d": "Sessions last 7d",
     "events_last_30d": "Recent event volume",
+    "events_last_7d": "Events last 7d",
     "net_revenue_last_30d": "Recent net revenue",
+    "net_revenue_last_7d": "Net revenue last 7d",
     "discount_amount_last_30d": "Recent discount amount",
     "average_order_value_last_30d": "Average order value",
     "average_items_per_order_last_30d": "Average items per order",
@@ -31,20 +35,35 @@ CHURN_LABELS = {
     "cart_abandonment_rate_last_30d": "Cart abandonment rate",
     "coupon_engagement_rate_last_30d": "Coupon engagement rate",
     "discount_dependency_ratio_last_30d": "Discount dependency ratio",
+    "orders_per_session_last_30d": "Orders per session",
+    "revenue_per_session_last_30d": "Revenue per session",
+    "events_per_session_last_30d": "Events per session",
+    "active_days_last_30d": "Active days last 30d",
 }
 
 DEMAND_LABELS = {
     "category_id": "Category",
     "launch_age_days": "Launch age days",
     "units_sold_last_30d": "Units sold last 30d",
+    "units_sold_last_14d": "Units sold last 14d",
+    "units_sold_last_7d": "Units sold last 7d",
     "orders_with_product_last_30d": "Orders with product last 30d",
+    "orders_with_product_last_7d": "Orders with product last 7d",
     "revenue_last_30d": "Revenue last 30d",
+    "revenue_last_7d": "Revenue last 7d",
     "average_sold_price_last_30d": "Average sold price",
     "average_discount_pct_last_30d": "Average discount percent",
     "average_margin_last_30d": "Average margin",
     "inventory_on_hand_mean_last_7d": "Inventory on hand",
     "inventory_reserved_mean_last_7d": "Reserved inventory",
+    "inventory_on_hand_latest": "Inventory on hand latest",
+    "inventory_reserved_latest": "Reserved inventory latest",
+    "inventory_reserved_share_last_7d": "Reserved share",
+    "stock_to_sales_ratio_last_30d": "Stock to sales ratio",
     "competitor_price_gap_mean_last_7d": "Competitor price gap",
+    "competitor_price_gap_latest": "Competitor price gap latest",
+    "base_price": "Base price",
+    "average_daily_units_last_30d": "Average daily units",
 }
 
 
@@ -125,12 +144,16 @@ def generate_explanations(config: ExplainabilityConfig) -> dict[str, object]:
     product_matrix = _to_matrix(product_rows, DEMAND_FEATURE_COLUMNS)
 
     churn_imputer = churn_pipeline.named_steps["imputer"]
-    churn_scaler = churn_pipeline.named_steps["scaler"]
     churn_classifier = churn_pipeline.named_steps["classifier"]
     customer_imputed = churn_imputer.transform(customer_matrix)
-    customer_scaled = churn_scaler.transform(customer_imputed)
-    churn_explainer = shap.LinearExplainer(churn_classifier, customer_scaled)
-    churn_shap_values = _compute_explanation_values(churn_explainer, customer_scaled)
+    if "scaler" in churn_pipeline.named_steps and hasattr(churn_classifier, "coef_"):
+        churn_scaler = churn_pipeline.named_steps["scaler"]
+        customer_explainer_matrix = churn_scaler.transform(customer_imputed)
+        churn_explainer = shap.LinearExplainer(churn_classifier, customer_explainer_matrix)
+    else:
+        customer_explainer_matrix = customer_imputed
+        churn_explainer = shap.TreeExplainer(churn_classifier)
+    churn_shap_values = _compute_explanation_values(churn_explainer, customer_explainer_matrix)
     churn_probabilities = churn_pipeline.predict_proba(customer_matrix)[:, 1]
 
     demand_imputer = demand_pipeline.named_steps["imputer"]
