@@ -6,4 +6,4 @@ class Base(DeclarativeBase):
 
 
 # Import model modules so Alembic can discover metadata.
-from retailiq_api.models import behavior, catalog, customer, order, pricing  # noqa: E402,F401
+from retailiq_api.models import churn, customer  # noqa: E402,F401

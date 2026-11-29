@@ -1,30 +1,25 @@
+FROM python:3.12-slim AS build
+
+WORKDIR /app/apps/api
+RUN python -m pip install --no-cache-dir uv==0.9.5
+COPY apps/api/pyproject.toml apps/api/uv.lock apps/api/README.md ./
+COPY apps/api/src ./src
+RUN uv sync --locked --no-dev --no-editable --no-cache
+
 FROM python:3.12-slim AS runtime
 
-ENV PYTHONDONTWRITEBYTECODE=1
-ENV PYTHONUNBUFFERED=1
-ENV PIP_NO_CACHE_DIR=1
-ENV APP_DATA_ROOT=/app
-
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    PATH="/app/apps/api/.venv/bin:$PATH"
 WORKDIR /app
 
-RUN apt-get update \
-    && apt-get install -y --no-install-recommends build-essential curl \
-    && rm -rf /var/lib/apt/lists/*
+COPY --from=build /app/apps/api/.venv /app/apps/api/.venv
+COPY alembic.ini ./
+COPY alembic ./alembic
 
-COPY apps/api/pyproject.toml /app/apps/api/pyproject.toml
-COPY apps/api/README.md /app/apps/api/README.md
-COPY apps/api/src /app/apps/api/src
-
-RUN python -m pip install --upgrade pip \
-    && python -m pip install /app/apps/api
-
-COPY alembic.ini /app/alembic.ini
-COPY alembic /app/alembic
-COPY .env.example /app/.env.example
-COPY sql /app/sql
-COPY data /app/data
-COPY ml /app/ml
-
+USER 10001:10001
 EXPOSE 8000
-
 CMD ["uvicorn", "retailiq_api.main:app", "--host", "0.0.0.0", "--port", "8000"]
+
+FROM runtime AS bootstrap
+COPY demo /app/demo

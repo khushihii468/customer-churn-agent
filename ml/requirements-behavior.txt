@@ -1,0 +1,2 @@
+-r requirements-churn.txt
+xgboost==3.2.0

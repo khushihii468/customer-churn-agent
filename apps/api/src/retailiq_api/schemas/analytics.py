@@ -1,63 +1,62 @@
 from __future__ import annotations
 
-from pydantic import BaseModel
+from datetime import date
+from typing import Literal
 
-from retailiq_api.schemas.explainability import ExplanationFactor
-
-
-class CustomerRiskReason(BaseModel):
-    label: str
-    value: float | int
-    feature: str | None = None
-    direction: str | None = None
-    impact_score: float | None = None
+from pydantic import BaseModel, ConfigDict
 
 
-class CustomerRiskResponse(BaseModel):
-    customer_id: int
-    churn_probability: float
-    risk_level: str
-    top_reasons: list[CustomerRiskReason]
-    recommended_actions: list[str]
+class ScoringRunResponse(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
 
-
-class PricingRecommendationResponse(BaseModel):
-    customer_id: int
-    product_id: int
-    category_id: int
-    churn_probability: float
-    predicted_units_next_7d: float
-    available_inventory_units: int
-    inventory_cover_days: float
-    base_price: float
-    avg_competitor_price: float
-    competitor_gap_pct: float
-    recommended_discount_pct: float
-    recommended_price: float
-    reasons: list[str]
-    demand_explanations: list[ExplanationFactor] = []
-
-
-class DashboardMetric(BaseModel):
-    label: str
-    value: float | int
-
-
-class DashboardCustomerRiskItem(BaseModel):
-    customer_id: int
-    churn_probability: float
-    risk_level: str
-
-
-class DashboardPricingItem(BaseModel):
-    customer_id: int
-    product_id: int
-    recommended_discount_pct: float
-    recommended_price: float
-    churn_probability: float
+    scoring_run_id: int
+    data_source: Literal["uci_online_retail_ii"]
+    run_kind: Literal["historical_demo"]
+    as_of: date
+    model_name: str
+    model_version: str
+    horizon_days: int
 
 
 class DashboardSummaryResponse(BaseModel):
-    metrics: list[DashboardMetric]
-    top_at_risk_customers: list[DashboardCustomerRiskItem]
-    top_pricing_opportunities: list[DashboardPricingItem]
+    run: ScoringRunResponse | None = None
+    customer_count: int = 0
+    average_risk_score: float | None = None
+    highest_risk_score: float | None = None
+
+
+class RankedCustomer(BaseModel):
+    rank: int
+    customer_id: int
+    source_customer_id: str
+    risk_score: float
+
+
+class RankedCustomersResponse(BaseModel):
+    run_id: int
+    page: int
+    page_size: int
+    total: int
+    customers: list[RankedCustomer]
+
+
+class BehaviorFeatures(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+
+    recency_days: int
+    frequency_90d: int
+    monetary_90d_gbp: float
+    mean_purchase_gap_180d: float | None
+    recency_gap_ratio: float | None
+    frequency_change_90d: int
+    spend_change_90d_gbp: float
+
+
+class CustomerRiskResponse(BaseModel):
+    run_id: int
+    customer_id: int
+    source_customer_id: str
+    risk_score: float
+    features: BehaviorFeatures
+    shap_base_value: float
+    shap_contributions: dict[str, float]

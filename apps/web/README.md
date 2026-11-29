@@ -1,63 +1,14 @@
-# RetailIQ Web
+# RetailIQ web dashboard
 
-Milestone 10 adds the first React + TypeScript analytics dashboard for RetailIQ.
+The React dashboard shows historical UCI Online Retail II churn scores from FastAPI. Choose a scoring date, page through the ranked customers, and open a customer to inspect the seven behavior features and signed SHAP score points.
 
-## What it shows
-
-- KPI summary from `/api/v1/dashboard/summary`
-- at-risk customer list
-- customer risk detail and explainability panel
-- pricing opportunities for the selected customer
-- pricing recommendation detail view
-- SHAP-based model drivers for churn and demand
-
-## Manual setup
-
-Install dependencies from `apps/web`:
+Follow the [local runbook](../../docs/runbooks/local-churn-dashboard.md) to start PostgreSQL and FastAPI. Then run:
 
 ```bash
-npm install
-```
-
-## Run
-
-Start the API first from `apps/api`, then from `apps/web` run:
-
-```bash
-npm run dev
-```
-
-The frontend expects the API at:
-
-`http://localhost:8000/api/v1`
-
-To override it:
-
-```bash
-VITE_API_BASE_URL=http://localhost:8000/api/v1 npm run dev
-```
-
-## Build
-
-```bash
+npm ci
+npm run dev -- --host 127.0.0.1 --strictPort
+npm test
 npm run build
 ```
 
-## Verification
-
-Use the repo-level verification targets from the repository root:
-
-```bash
-make web-build
-make verify-all
-```
-
-## Docker
-
-This app is also containerized in Milestone 13 and is served through Nginx on `http://localhost:3000` when started with:
-
-```bash
-docker compose up --build
-```
-
-Milestone 14 adds a production container profile that serves the frontend on port `80` and proxies `/api/v1` through Nginx.
+The Vite development server forwards `/api` to FastAPI at `http://127.0.0.1:8000`. A build can set `VITE_API_BASE_URL` when it needs to reach the API at a separate origin.
