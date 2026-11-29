@@ -23,3 +23,5 @@ Open the dashboard at `http://127.0.0.1:3000` and the API documentation at `http
 - [Deploy on one ARM64 EC2 instance in Mumbai](docs/runbooks/ec2-mumbai.md)
 - [PostgreSQL schema and ranking query](docs/architecture/churn-storage.md)
 - [Frozen model and evaluation](docs/ml/retail-behavior-churn.md)
+
+[GitHub Actions](.github/workflows/ci.yml) runs the API, PostgreSQL, ML and React checks, plus the production web build and ARM64 Docker builds, on pushes to `main` and pull requests targeting `main`. Open the **Actions** tab and select a run to see each job and its step logs.
