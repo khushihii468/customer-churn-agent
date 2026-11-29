@@ -57,4 +57,4 @@ ORDER BY p.risk_score DESC, p.customer_id
 LIMIT 200;
 ```
 
-The [database tests](../../apps/api/tests/test_churn_import.py) create isolated schemas in a PostgreSQL test database. Set `RETAILIQ_TEST_DATABASE_URL` to a `postgresql+psycopg://...` URL for a role allowed to create schemas, then run `uv run --project apps/api pytest apps/api/tests`. The tests apply Alembic and check duplicates, concurrent imports, late write failure, the historical label, and preservation of a pre-existing customer.
+The database tests apply Alembic and check duplicates, concurrent imports, rollback, historical labels, and migration of a pre-existing customer. [Run the integration tests](../runbooks/local-churn-dashboard.md#postgresql-integration-tests)

@@ -48,7 +48,7 @@ At the July origin, the selected model was the depth-8 Random Forest with both a
 | Frozen Phase 2 Logistic RFM | 0.425 | 0.671 | 0.376 | 0.688 | 0.486 | 48.3% | 0.191 | 0.563 |
 | Matched Random Forest RFM | 0.461 | 0.711 | 0.346 | 0.901 | 0.500 | 53.5% | 0.189 | 0.555 |
 | Logistic Regression with trend | 0.452 | 0.706 | 0.363 | 0.895 | 0.517 | 49.5% | 0.191 | 0.560 |
-| **Random Forest with cadence and trend** | **0.498** | **0.743** | 0.358 | 0.938 | 0.519 | **55.3%** | **0.182** | **0.536** |
+| **Random Forest with cadence and trend** | **0.498** | **0.744** | 0.358 | 0.938 | 0.519 | **55.3%** | **0.182** | **0.536** |
 | XGBoost with cadence and trend | 0.495 | 0.742 | 0.359 | 0.941 | 0.520 | 54.7% | 0.183 | 0.539 |
 
 The selected forest found 332 positive customer snapshots among 600 review slots, versus 321 for the matched forest and 290 for the frozen Phase 2 model. Its F1 cutoff of 0.25285 flagged 3,227 rows, including 2,071 false positives. Review capacity is a better operating rule for this experiment than acting on every flagged row. Its Brier score and log loss improved, but its mean probability was 37.4% against 28.0% observed. Even the 20–40% probability bin averaged 30.9% predicted and 18.6% observed. Use the result as evidence for a better ranking, with probability reliability still limited.

@@ -4,17 +4,7 @@ This runbook uses one On-Demand `t4g.small` instance with Ubuntu Server 24.04 LT
 
 ## Capacity and ARM64 compatibility
 
-**2 GiB is sufficient for this low-traffic historical demo.** Use the serial build commands below and keep 2 GiB of swap for occasional spikes. The swap is extra disk space for the operating system to use when RAM fills up.
-
-| Local ARM64 check | Measured result |
-|---|---:|
-| PostgreSQL, FastAPI and Nginx combined at idle | About 177 MiB RAM |
-| Same containers under a six-client test with 303 successful dashboard API requests | About 195 MiB RAM at the highest sample |
-| Clean, sequential React and API/bootstrap builds on two CPUs | 1.06 GiB peak inside a 1.25 GiB builder limit, with swap disabled for the builder |
-| Production images and database | About 570 MB of image layers before any cross-image savings, plus 66 MiB of PostgreSQL data |
-| Separate clean builder cache | About 875 MB |
-
-The native Linux ARM64 build exercised Python 3.12, the locked Python packages, Node 22 and the locked npm dependencies. PostgreSQL 16 Alpine, the API/bootstrap images and Nginx ran on ARM64. I tested the Caddy configuration and a local TLS proxy on ARM64. Ubuntu publishes an ARM64 Caddy package. These are local measurements, and the Ubuntu host, Docker daemon, Caddy and traffic add their own overhead. A 20 GiB root volume leaves room for those packages, swap, build layers, logs, and system updates. [Docker ARM64 support](https://docs.docker.com/engine/install/ubuntu/), [Ubuntu Caddy package](https://packages.ubuntu.com/noble/caddy)
+**2 GiB was sufficient for the deployed historical demo.** The application containers used about 115 MiB at idle and 123 MiB during a short, light-load check. The host peaked at 694 MiB during build and startup, and the root filesystem used about 6.3 GiB after setup. Use the serial build commands and keep 2 GiB of swap for spikes. [Docker ARM64 support](https://docs.docker.com/engine/install/ubuntu/), [Ubuntu ARM64 Caddy package](https://packages.ubuntu.com/noble/caddy)
 
 ## AWS Console steps
 
@@ -167,4 +157,4 @@ The estimate excludes taxes, any snapshots, domain registration or DNS provider 
 
 AWS lists a separate `t4g.small` trial in Mumbai that can cover up to 750 aggregate instance hours per month through December 31, 2026 UTC. If those hours cover the instance, the estimate drops to **$5.47 per 730-hour month** for EBS and IPv4 before credits. Stopping for a full month with the auto-assigned IP released leaves about **$1.82** for the attached 20 GiB volume. [AWS T4g trial terms](https://aws.amazon.com/ec2/faqs/), [EC2 stop and start charges](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/Stop_Start.html)
 
-Check the eligible services for your $159.82 promotional credit in **Billing → Credits**. Use January 14, 2027 as the confirmed expiration, and plan to stop or retire the deployment before then if you want to avoid charges beyond the credit window. A stopped instance still has an EBS charge. [AWS Free Tier and credit information](https://aws.amazon.com/free/free-tier-faqs/)
+Check credit eligibility and expiration in **Billing → Credits** before relying on promotional pricing. [AWS Free Tier and credit information](https://aws.amazon.com/free/free-tier-faqs/)
