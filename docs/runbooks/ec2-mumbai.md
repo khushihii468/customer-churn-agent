@@ -81,13 +81,13 @@ docker compose version
 
 ## Copy the application and start it
 
-Run these commands from a RetailIQ checkout whose current commit includes this runbook and the deployment configuration. The archive contains only files from that commit. It excludes local secrets, Git history, and the original dataset. There is no GitHub credential to install on EC2.
+Run these commands from a RetailIQ checkout whose current commit includes this runbook and the deployment configuration. The archive contains only files from that commit. It excludes local secrets, Git history, and the original dataset. There is no GitHub credential to install on EC2. Preserve the archive's file modes so the non-root migration container can read its configuration, even if your shell uses a restrictive default file mode.
 
 ```bash
 bundle=$(mktemp /tmp/retailiq-ec2.XXXXXX)
 git archive --format=tar.gz -o "$bundle" HEAD
 scp -i "$KEY" "$bundle" "ubuntu@$EC2_IP:retailiq-app.tar.gz"
-ssh -i "$KEY" "ubuntu@$EC2_IP" 'mkdir -p ~/retailiq && tar -xzf ~/retailiq-app.tar.gz -C ~/retailiq'
+ssh -i "$KEY" "ubuntu@$EC2_IP" 'install -d -m 0700 ~/retailiq && tar --same-permissions --no-same-owner -xzf ~/retailiq-app.tar.gz -C ~/retailiq'
 ```
 
 Then SSH back into EC2 and run the following from `~/retailiq`. The local `.env` selects the EC2 logging override and the loopback-only listener. The Make target generates a fresh random 32-byte PostgreSQL secret in `.secrets/postgres_password`. Build the images one at a time to limit peak memory. Starting Compose applies migrations and loads the 4,404 historical predictions. Preserve the secret with the volume. Updating the secret file alone will leave the initialized database using its previous password.
