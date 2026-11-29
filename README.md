@@ -20,5 +20,6 @@ Open the dashboard at `http://127.0.0.1:3000` and the API documentation at `http
 | `docs` | Runbooks, schema notes, and evaluation results |
 
 - [Start, restart, and shut down the Docker stack](docs/runbooks/local-churn-dashboard.md)
+- [Deploy on one ARM64 EC2 instance in Mumbai](docs/runbooks/ec2-mumbai.md)
 - [PostgreSQL schema and ranking query](docs/architecture/churn-storage.md)
 - [Frozen model and evaluation](docs/ml/retail-behavior-churn.md)

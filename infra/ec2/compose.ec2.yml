@@ -1,0 +1,16 @@
+# Use with docker-compose.yml on the single-instance deployment.
+x-logging: &logging
+  driver: local
+  options:
+    max-size: "10m"
+    max-file: "3"
+
+services:
+  postgres:
+    logging: *logging
+  bootstrap:
+    logging: *logging
+  api:
+    logging: *logging
+  web:
+    logging: *logging
